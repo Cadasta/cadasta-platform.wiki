@@ -56,3 +56,4 @@ Lint your code using [Flake8](https://pypi.python.org/pypi/flake8) for potential
 - Vim: [vim-flake8](https://github.com/nvie/vim-flake8)
 - Sublime Text: [SublimeLinter-flake8](https://github.com/SublimeLinter/SublimeLinter-flake8) (requires [SublimeLinter](http://www.sublimelinter.com/en/latest/))
 - Atom: [linter-flake8](https://atom.io/packages/linter-flake8) (requires [linter](https://atom.io/packages/linter))
+- Emacs: Flake8 [works with flymake](http://www.emacswiki.org/emacs/PythonProgrammingInEmacs).
