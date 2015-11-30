@@ -1,3 +1,3 @@
 # Contributing
 
-- [[Contrbuting Style Guide]]
+- [[Contributing Style Guide]]
