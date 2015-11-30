@@ -1,6 +1,6 @@
-# Python
+## Python
 
-## General rules
+### General rules
 
 We write Python3.
 
@@ -10,7 +10,7 @@ We follow [PEP8 conventions](https://www.python.org/dev/peps/pep-0008/) througho
 - Maximum line length is 79 characters. 
 - Always encode source files in UTF-8.
 
-### A few words on strings
+#### A few words on strings
 
 Use single quotes for symbol-like strings and double quotes for natural language messages:
 
@@ -40,7 +40,7 @@ Make interpolated strings readable:
 
 Never use string concatenation—it makes internationalisation impossible.
 
-## Text editors
+### Text editors
 
 Use the IDE or text editor you personally prefer.
 
@@ -57,3 +57,8 @@ Lint your code using [Flake8](https://pypi.python.org/pypi/flake8) for potential
 - Sublime Text: [SublimeLinter-flake8](https://github.com/SublimeLinter/SublimeLinter-flake8) (requires [SublimeLinter](http://www.sublimelinter.com/en/latest/))
 - Atom: [linter-flake8](https://atom.io/packages/linter-flake8) (requires [linter](https://atom.io/packages/linter))
 - Emacs: Flake8 [works with flymake](http://www.emacswiki.org/emacs/PythonProgrammingInEmacs).
+
+
+## Javascript
+
+Airbnb has pulled together comprehensive [ES6](https://github.com/airbnb/javascript) and [React](https://github.com/airbnb/javascript/tree/master/react) guides that we follow for everything JavaScript. 
