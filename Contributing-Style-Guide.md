@@ -1,0 +1,58 @@
+# Python
+
+## General rules
+
+We write Python3.
+
+We follow [PEP8 conventions](https://www.python.org/dev/peps/pep-0008/) throughout all our Python code. Key principles include:
+
+- Always use spaces for indentation. Four spaces make one tab. 
+- Maximum line length is 79 characters. 
+- Always encode source files in UTF-8.
+
+### A few words on strings
+
+Use single quotes for symbol-like strings and double quotes for natural language messages:
+
+```python
+MESSAGES = {
+    'English': "This organisation has no members.",
+    'German':  "Diese Organisation hat keine Mitglieder."
+}
+```
+
+Use triple-double quotes for doc strings:
+
+```python
+def get_members(self):
+    """Returns all members"""
+    return self.members
+```
+
+Make interpolated strings readable:
+
+```python
+"{org_name} has {num_members} members.".format(
+    org_name="Habitat for Humanity",
+    num_members=10
+)
+```
+
+Never use string concatenation—it makes internationalisation impossible.
+
+## Text editors
+
+Use the IDE or text editor you personally prefer.
+
+The repository contains an [EditorConfig](http://editorconfig.org/) file, which helps developers maintain consistent coding styles between different editors and IDEs. EditorConfig plugins are available for most editors:
+
+- [Emacs](https://github.com/editorconfig/editorconfig-emacs)
+- [vim](https://github.com/editorconfig/editorconfig-vim)
+- [SublimeText](https://github.com/sindresorhus/editorconfig-sublime)
+- [Atom](https://github.com/sindresorhus/atom-editorconfig)
+
+Lint your code using [Flake8](https://pypi.python.org/pypi/flake8) for potential errors before committing. Flake8 provider are available for several text editors: 
+
+- Vim: [vim-flake8](https://github.com/nvie/vim-flake8)
+- Sublime Text: [SublimeLinter-flake8](https://github.com/SublimeLinter/SublimeLinter-flake8) (requires [SublimeLinter](http://www.sublimelinter.com/en/latest/))
+- Atom: [linter-flake8](https://atom.io/packages/linter-flake8) (requires [linter](https://atom.io/packages/linter))
