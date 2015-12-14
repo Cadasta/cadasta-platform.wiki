@@ -10,6 +10,16 @@ We follow [PEP8 conventions](https://www.python.org/dev/peps/pep-0008/) througho
 - Maximum line length is 79 characters. 
 - Always encode source files in UTF-8.
 
+#### Imports
+
+Try to keep your imports small and only import those definitions of a module that you actually need in your script. 
+
+```python
+from django.views.generic import CreateView, TemplateView
+```
+
+If you, however, need many definitions from a single module it's more readable better to import the module and call the definitions from the module.
+
 #### A few words on strings
 
 Use single quotes for symbol-like strings and double quotes for natural language messages:
