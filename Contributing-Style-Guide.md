@@ -18,7 +18,32 @@ Try to keep your imports small and only import those definitions of a module tha
 from django.views.generic import CreateView, TemplateView
 ```
 
-If you, however, need many definitions from a single module it's more readable better to import the module and call the definitions from the module.
+If you, however, need many definitions from a single module it's more readable to import the module and call the definitions from the module.
+
+Don't do:
+
+```python
+from django.views.generic import (CreateView, TemplateView, ListView,
+    UpdateView, DeleteView)
+```
+
+Do this instead:
+
+```python
+from django.views import generic as generic_views
+
+(...)
+
+generic_views.CreateView(...)
+```
+
+Never import `*` from a module. This can significantly affect performance and might have other unwanted consequences. 
+
+Don't do this, ever:
+
+```python
+from django.views import *
+```
 
 #### A few words on strings
 
