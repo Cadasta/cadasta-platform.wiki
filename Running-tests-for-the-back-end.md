@@ -1,4 +1,6 @@
-SSH into to the VM, activate the virtualenv:
+Backend tests are written and executed using [pytest](http://pytest.org/latest/) and [Django's test framework](https://docs.djangoproject.com/en/1.8/topics/testing/).
+
+We recommend running the tests from inside your Virtual Machine using the virtualenv provided. Before running the tests, you'll need to SSH into to the Virtual Machine and activate the virtualenv:
 
 ```
 vagrant ssh
@@ -6,7 +8,7 @@ cd /vagrant/
 source env/bin/activate
 ```
 
-From the repository's root run:
+To run the tests from the repository's root:
 
 ```
 py.test cadasta
