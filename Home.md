@@ -14,5 +14,7 @@
 
 - Front-end
   - [[Running tests for the front-end]]
+  - [[Best practices for front-end testing]]
 - Backend
   - [[Running tests for the back-end]]
+  - [[Best practices for back-end testing]]
