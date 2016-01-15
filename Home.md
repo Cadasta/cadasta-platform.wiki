@@ -10,6 +10,12 @@
 - [[Installation]]
 - [[Run for development]]
 
+## Examples
+
+- [[Reusable actions]]
+- [[Creating and handling HTTP requests]]
+- [[Links]]
+
 ## Testing
 
 - Front-end
