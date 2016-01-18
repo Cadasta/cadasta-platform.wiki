@@ -17,3 +17,5 @@ Change into the `app` directory and start the development server:
 cd app
 npm start
 ```
+
+**Note**: this is *not* inside the Vagrant VM!
