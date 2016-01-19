@@ -97,3 +97,8 @@ Lint your code using [Flake8](https://pypi.python.org/pypi/flake8) for potential
 ## Javascript
 
 Airbnb has pulled together comprehensive [ES6](https://github.com/airbnb/javascript) and [React](https://github.com/airbnb/javascript/tree/master/react) guides that we follow for everything JavaScript. 
+
+Use ESLint to lint your JS code:
+
+- Airbnb has a [ESLint config](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) companioning the style guide.
+- Learn how to setup [ESLint with Sublime Text](http://jonathancreamer.com/setup-eslint-with-es6-in-sublime-text/)
