@@ -49,14 +49,17 @@ TestUtils.Simulate.submit(forms[0]);
 
 #### Testing actions that send HTTP requests
 
-To test actions that send asynchronous requests to the server, use [redux-mock-store](https://github.com/arnaudbenard/redux-mock-store) to mock a store and [nock](https://github.com/pgte/nock) to mock server responses.
+To test actions that send asynchronous requests to the server, use [redux-mock-store](https://github.com/arnaudbenard/redux-mock-store) to mock a store and [sinon.fakeServer](http://sinonjs.org/docs/#server) (scroll down a bit) to mock server responses.
 
 Use it like:
 
 ```javascript
-nock(SETTINGS.API_BASE)
-  .post('/account/logout/', {})
-  .reply(200)
+
+
+const server = sinon.fakeServer.create(); // overwrite XHR
+server.autoRespond = true; // automatically respond to all requests
+
+server.respondWith('POST', SETTINGS.API_BASE + '/account/logout/', JSON.stringify(response));
 
 const expectedActions = [
   { type: messageActions.REQUEST_START, keepMessages: true },
@@ -66,4 +69,8 @@ const expectedActions = [
 
 const store = mockStore({}, expectedActions, done);
 store.dispatch(accountActions.accountLogout())
+
+server.restore(); // restore original XHR
 ```
+
+If you need `fakeServer` in many tests throughout a test suite, you can create and restore `fakeServer` in [Mocha's `beforeEach` and `afterEach` hooks](https://mochajs.org/#hooks), respectively.
