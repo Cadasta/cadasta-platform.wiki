@@ -16,7 +16,9 @@
 - [[Creating and handling HTTP requests]]
 - [[Links]]
 
-## Testing
+## Infrastructure
+
+#### Testing
 
 - Front-end
   - [[Running tests for the front-end]]
@@ -24,3 +26,7 @@
 - Backend
   - [[Running tests for the back-end]]
   - [[Best practices for back-end testing]]
+
+#### Utilities
+
+ - [[Translation]]
