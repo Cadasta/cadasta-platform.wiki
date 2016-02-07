@@ -93,7 +93,7 @@ The Ansible roles used for provisioning are listed in the following table:
 | cadasta/install       |      |   X   | Set up `/opt/cadasta`; clone `cadasta-platform` repo; set up environment variables |
 | cadasta/application   |  X   |   X   | Create virtual environment; install requirements; Django migrate |
 | cadasta/development   |  X   |       | Install Python development requirements |
-| cadasta/production    |  X   |   X   | Build front-end Webpack bundle |
+| cadasta/production    |      |   X   | Build front-end Webpack bundle |
 | webserver/common      |  X   |   X   | Install nginx |
 | webserver/development |  X   |       | Set up development site configuration |
 | webserver/production  |      |   X   | Install uWSGI; set up uWSGI emperor process; set up production site configuration; set up uWSGI |
