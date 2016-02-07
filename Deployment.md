@@ -50,7 +50,7 @@ Run the `create-deployment` script, giving the name of an AWS credentials profil
 ./create-deployment cadasta
 ```
 
-The credentials profile that you use needs to have permissions to create a wide range of AWS resources (CloudFormation stackss, EC2 instances, RDS instances, and supporting infrastructure).
+The credentials profile that you use needs to have permissions to create a wide range of AWS resources (CloudFormation stacks, EC2 instances, RDS instances, and supporting infrastructure).
 
 Answer the questions asked by the script (endpoint URLs, AWS instance types) and the script will create and save a new deployment to the `cadasta-secrets` S3 bucket.
 
