@@ -80,9 +80,11 @@ The Ansible roles used for provisioning are listed in the following table:
 | db/common             |  X   |   X   | Configure Postgres APT |
 | db/development        |  X   |       | Install Postgres server and other packages; set up local authentication; create Cadasta database, database user; install PostGIS |
 | db/production         |      |   X   | Install Postgres client and other packages; create Cadasta database, database user; install PostGIS |
+| node                  |  X   |   X   | Set up NodeJS environment (Node 5.5.0, NPM 2) |
 | cadasta/install       |      |   X   | Set up `/opt/cadasta`; clone `cadasta-platform` repo; set up environment variables |
 | cadasta/application   |  X   |   X   | Create virtual environment; install requirements; Django migrate; build front-end |
 | cadasta/development   |  X   |       | Install Python development requirements |
+| cadasta/production    |  X   |   X   | Build Webpack bundle |
 | webserver/common      |  X   |   X   | Install nginx |
 | webserver/development |  X   |       | Set up development site configuration |
 | webserver/production  |      |   X   | Install uWSGI; set up uWSGI emperor process; set up production site configuration; set up uWSGI |
@@ -94,3 +96,5 @@ The primary differences between development and production are:
 2. In development, the web server setup is simple, since it is assumed that developers will SSH into the virtual machine and start the Django development server manually.  In production, the platform Django application is managed by uWSGI, so there is a more complicated setup required to deal with this.
 
 3. To avoid storing secrets in public repositories, values need to be passed to production hosts in environment variables.  This isn't a problem in development, since everything is fixed and simpple.  In particular, values in the Django [config.settings.production](https://github.com/Cadasta/cadasta-platform/blob/master/cadasta/config/settings/production.py) are all taken from environment variables.  These are needed in two places: first, for running the uWSGI instances that manage the Django app, and second, when Django database migrations are done, or when administrators need to perform actions on the production host.  In the first case, the environment variable settings are put into the `uwsgi.ini` file for the application.  The second case is managed by putting environment variable settings additionally into the global `/etc/environment` file, *and* by enabling these environment variables for use in SSH secure sessions (otherwise tasks run from Ansible won't pick up the values from `/etc/environment`).
+
+Important: in production, in order to maintain consistency between the development and production environments for the front-end code, specific version of NodeJS and NPM are installed in both instances.  You can get into a mess when developing if the Node and NPM versions on your host system are very different from the versions used in the VM (NodeJS 5.5.0 and NPM 2).
