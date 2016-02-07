@@ -29,6 +29,15 @@ python cadasta/manage.py runserver
 
 The platform API server is then accessible at `http://localhost:5000/` on the host.
 
+The client is run from the host system:
+
+```
+cd app
+npm start
+```
+
+See the **Important** note below about potential pitfalls here...
+
 ## Production
 
 Deployment onto an AWS CloudFormation stack is done using the scripts in the `deployment/scripts` directory.  Note that all of the following descriptions rely on having appropriately set-up IAM credentials on AWS.  None of this will work otherwise.  The deployment scripts are all currently configured only to work for deployments to AWS resource controlled by the main Cadasta account.  If you find yourself wanting to make mirrors of the Cadasta platform elsewhere, contact iross@cadasta.org for guidance.
@@ -97,4 +106,4 @@ The primary differences between development and production are:
 
 3. To avoid storing secrets in public repositories, values need to be passed to production hosts in environment variables.  This isn't a problem in development, since everything is fixed and simpple.  In particular, values in the Django [config.settings.production](https://github.com/Cadasta/cadasta-platform/blob/master/cadasta/config/settings/production.py) are all taken from environment variables.  These are needed in two places: first, for running the uWSGI instances that manage the Django app, and second, when Django database migrations are done, or when administrators need to perform actions on the production host.  In the first case, the environment variable settings are put into the `uwsgi.ini` file for the application.  The second case is managed by putting environment variable settings additionally into the global `/etc/environment` file, *and* by enabling these environment variables for use in SSH secure sessions (otherwise tasks run from Ansible won't pick up the values from `/etc/environment`).
 
-Important: in production, in order to maintain consistency between the development and production environments for the front-end code, specific version of NodeJS and NPM are installed in both instances.  You can get into a mess when developing if the Node and NPM versions on your host system are very different from the versions used in the VM (NodeJS 5.5.0 and NPM 2).
+**Important**  In order to maintain consistency between the development and production environments for the front-end code, specific version of NodeJS and NPM are installed in both instances, on the AWS instance for production and in the VM for development.  You can get into a mess when developing if the Node and NPM versions on your host system are very different from the versions used in the VM (NodeJS 5.5.0 and NPM 2).
