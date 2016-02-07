@@ -2,7 +2,7 @@ Setup uses Ansible for both local development and deployment to AWS.  As much of
 
 ## Development
 
-Set up as described in the platform README:
+Set up as described in [[Run for development]]:
 
 Install:
 
