@@ -4,7 +4,7 @@ For development, we recommend to run server-side components inside a VirtualBox 
 
 	- [VirtualBox](https://www.virtualbox.org/)
 	- [Vagrant](https://www.vagrantup.com/)
-	- [Ansible](http://www.ansible.com/)
+	- [Ansible](http://www.ansible.com/) (version 2 or later)
 
 2. Clone the [repository](https://github.com/cadasta/cadasta-platform) from Github.
 
