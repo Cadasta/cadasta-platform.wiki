@@ -16,5 +16,5 @@ The provisioning provides everything that is required for server-side components
 
 To build and run client-side components you will also need to install Node and SASS on your host machine:
 
-- [NodeJS](https://nodejs.org/) (v4.x+ required)
+- [NodeJS](https://nodejs.org/) (v4.x+ required, with NPM 2)
 - [SASS](http://sass-lang.com/install) (you might have to install [Ruby](https://www.ruby-lang.org/en/documentation/installation/) as well)
