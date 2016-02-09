@@ -13,7 +13,7 @@ We follow a straightforward workflow when contributing new code:
 
 4. The team will review your contributions and eventually merge your work into `master`.
 
-## Create pull requests
+## Creating pull requests
 
 Before you create a PR, please do the following:
 
