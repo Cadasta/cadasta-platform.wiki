@@ -5,7 +5,7 @@ We recommend running the tests from inside your Virtual Machine using the virtua
 ```
 vagrant ssh
 cd /vagrant/
-source env/bin/activate
+source /opt/cadasta/env/bin/activate
 ```
 
 To run the tests from the repository's root:

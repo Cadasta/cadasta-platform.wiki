@@ -1,20 +1,38 @@
-For development, we recommend to run server-side components inside a VirtualBox that is provisioned using Vagrant and Ansible. Client-side components should be build and run on the host system using the provided Webpack configurations. 
+### Development setup
+
+For development, we recommend running both server- and client-side components within a virtual machine provisioned using Vagrant and Ansible.  Client-side components are run within the virtual machine using the provided Webpack configurations.
 
 1. To get started install the prerequsites on your host machine:
 
-	- [VirtualBox](https://www.virtualbox.org/)
-	- [Vagrant](https://www.vagrantup.com/)
-	- [Ansible](http://www.ansible.com/) (version 2 or later)
+  - [VirtualBox](https://www.virtualbox.org/)
+  - [Vagrant](https://www.vagrantup.com/)
+  - [Ansible](http://www.ansible.com/) (version 2 or later)
 
-2. Clone the [repository](https://github.com/cadasta/cadasta-platform) from Github.
+2. Clone the [repository](https://github.com/cadasta/cadasta-platform) from GitHub.
 
 3. Provision the VM (this may take a while):
-	```
+   ```
   vagrant up --provision
-  ```
-The provisioning provides everything that is required for server-side components and most of the requirements for front-end development. 
+   ```
+The provisioning provides everything required for both server- and client-side components.
 
-To build and run client-side components you will also need to install Node and SASS on your host machine:
+### Running the development servers
 
-- [NodeJS](https://nodejs.org/) (v4.x+ required, with NPM 2)
-- [SASS](http://sass-lang.com/install) (you might have to install [Ruby](https://www.ruby-lang.org/en/documentation/installation/) as well)
+To run the REST API server, SSH into the virtual machine, activate the Python virtual environment and start the Django development server:
+
+```
+vagrant ssh
+cd /vagrant
+source /opt/cadasta/env/bin/activate
+python cadasta/manage.py runserver
+```
+
+To run the development server for the client-side components, SSH into the virtual machine and use the NPM task runner to run the Webpack development server:
+
+```
+vagrant ssh
+cd /vagrant/app
+npm start
+```
+
+Once the Webpack development server reports that its Javascript bundle is ready (this takes a few seconds when the server is started), the Cadasta platform front page will be accessible on the host machine at `http://localhost:8080/`.
