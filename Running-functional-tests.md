@@ -44,4 +44,4 @@ The VM setup for functional testing has some differences and additional complexi
 
 This may seem a little complicated, but it's the best way to get the functional test setup close to a "real" deployment setup.
 
-Functional tests on Travis work in a similar way, going as far as installing nginx to reverse proxy the Django test server.
+**Travis** Functional tests don't yet work on Travis.  We'll get them working there as well at some point.
