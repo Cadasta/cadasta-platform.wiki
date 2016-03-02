@@ -29,10 +29,11 @@ python cadasta/manage.py runserver
 
 The platform API server is then accessible at `http://localhost:5000/` on the host.
 
-The client is run from the host system:
+The client is also run inside the VM:
 
 ```
-cd app
+vagrant ssh
+cd /vagrant/app
 npm start
 ```
 
