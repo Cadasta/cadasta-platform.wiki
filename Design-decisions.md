@@ -1,3 +1,5 @@
+This page is a temporary home for design decisions, comments, questions raised throughout the wireframing process.  This will eventually be housed in a more formalized full scope requirements document. 
+
 ## Archive/Delete/Deactivate
 In general these actions will be not be easily accessible. They will only be available to certain roles (system administrators) and those menu options will be hidden to most users. 
 
