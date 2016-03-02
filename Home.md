@@ -52,3 +52,4 @@
 
 ## Platform Other
 - [[Reusable Components]]
+- [[Design Decisions]]
