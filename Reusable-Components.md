@@ -1,4 +1,4 @@
-Reusable components are being defined here and used throughout the platform.
+Reusable components are defined here and will be used throughout the platform.
 
 ## Keyword Search
 
