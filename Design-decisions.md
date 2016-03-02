@@ -8,4 +8,12 @@ Usernames are publicly viewed.  Full names, email and other information will not
 
 This means that in the platform the public will be able to see that "clash" added X on 2016-02-29.
 
+## Adding Members to Organizations
+Org admins will need to either know the username or email address to add them to an organization.  The user will then receive an email and will accept the invitation if they are currently a member or need to register before then accepting the invitation to join the organization.
+
+##  Private Organizations
+Organizations may opt to remain private.  This means that they will only be visible to its members.
+
+
+
 
