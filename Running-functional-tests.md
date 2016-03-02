@@ -8,7 +8,7 @@ We use [Selenium](http://docs.seleniumhq.org/) and [PhantomJS](http://phantomjs.
 
 1. Open two windows with SSH sessions in the development VM.
 2. Do `npm start` in the `app` directory in one SSH session to start the Webpack dev server.
-3. In the other SSH session, activate the Python virtual environment and go to the `/vagrant/functional_testing` directory.
+3. In the other SSH session, activate the Python virtual environment (`/opt/cadasta/env`) and go to the `/vagrant/functional_tests` directory.
 
 In that second SSH session, you can then alternate between:
 
