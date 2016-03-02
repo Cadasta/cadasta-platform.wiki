@@ -47,5 +47,8 @@
 - 2.0 Projects
 - 3.0 Organizations
 - [[4.0 Users]]
+- Registration
+- Utilities
 
+## Platform Other
 - [[Reusable Components]]
