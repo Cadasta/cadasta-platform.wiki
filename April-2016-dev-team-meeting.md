@@ -12,3 +12,21 @@
 ### Resources
 
  - [Leaflet](http://leafletjs.com)
+ - [react-leaflet](https://github.com/PaulLeCam/react-leaflet)
+
+#### Map Rendering
+
+ - [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster)
+ - [Leaflet.LayerGroup.Collision](https://github.com/MazeMap/Leaflet.LayerGroup.Collision)
+
+#### Geometry editing
+
+ - [Leaflet.PM](https://github.com/codeofsumit/leaflet.pm)
+ - [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw)
+ - [Leaflet.Editable](https://github.com/yohanboniface/Leaflet.Editable)
+ - [Leaflet.Snap](https://github.com/makinacorpus/Leaflet.Snap)
+
+#### Export/Print
+
+ - [Leaflet.print](https://github.com/aratcliffe/Leaflet.print)
+ - [Leaflet-image](https://github.com/mapbox/leaflet-image)
