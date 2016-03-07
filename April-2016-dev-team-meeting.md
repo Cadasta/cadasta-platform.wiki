@@ -7,7 +7,7 @@
 ### Goals
 
  - Project map view
- - Map tools (map editing, clustering, polygon later display, etc.)
+ - Map tools (map editing, clustering, polygon layer display, etc.)
 
 ### Resources
 
