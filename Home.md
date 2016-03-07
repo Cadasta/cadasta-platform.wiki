@@ -23,6 +23,7 @@
 ## Architecture
 
  - [[Platform data model]]
+ - [[Object life cycles]]
 
 ## Infrastructure
 
