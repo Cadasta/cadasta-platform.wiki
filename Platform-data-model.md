@@ -215,7 +215,7 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
   **ID**   | **Type**   | **Geometry**
   -------- | ---------- | -----------------
-  *H*      | Parcel     | <polygon>
+  *H*      | Parcel     | &lt;polygon&gt;
 
 ### 3.1.4. Tenure relationship table
 
@@ -269,9 +269,9 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
   **ID**   | **Type**             | **Geometry**      | **Description**
   -------- | -------------------- | ----------------- | ----------------------
-  *CB*     | Community boundary   | <polygon>         | Informalville
-  *P~1~*   | Parcel               | <point>           | n/a
-  *P~2~*   | Parcel               | <point>           | n/a
+  *CB*     | Community boundary   | &lt;polygon&gt;   | Informalville
+  *P~1~*   | Parcel               | &lt;point&gt;     | n/a
+  *P~2~*   | Parcel               | &lt;point&gt;     | n/a
   ...      | ...                  | ...               | ...
   *B~1~*   | Building             | n/a               | Red roof, unit no. 2
   *B~2~*   | Building             | n/a               | SW corner, near pump
@@ -337,7 +337,7 @@ Spatial unit table:
 
   **ID**   | **Type**   | **Geometry**      | **From**     | **To**
   -------- | ---------- | ----------------- | ------------ | ------------
-  *P*      | Parcel     | <polygon>         | 0001-01-01   | 9999-12-31
+  *P*      | Parcel     | &lt;polygon&gt;   | 0001-01-01   | 9999-12-31
 
 Party relationship table:
 
@@ -371,7 +371,7 @@ Spatial unit table:
 
   **ID**   | **Type**   | **Geometry**      | **From**     | **To**
   -------- | ---------- | ----------------- | ------------ | ------------
-  *P*      | Parcel     | <polygon>         | 0001-01-01   | 9999-12-31
+  *P*      | Parcel     | &lt;polygon&gt;   | 0001-01-01   | 9999-12-31
 
 Party relationship table:
 
@@ -408,9 +408,9 @@ Spatial unit table:
 
   **ID**   | **Type**   | **Geometry**      | **From**     | **To**
   -------- | ---------- | ----------------- | ------------ | ------------
-  *P*      | Parcel     | <polygon>         | 0001-01-01   | 2015-03-05
-  *P~1~*   | Parcel     | <polygon>         | 2015-03-05   | 9999-12-31
-  *P~2~*   | Parcel     | <polygon>         | 2015-03-05   | 9999-12-31
+  *P*      | Parcel     | &lt;polygon&gt;   | 0001-01-01   | 2015-03-05
+  *P~1~*   | Parcel     | &lt;polygon&gt;   | 2015-03-05   | 9999-12-31
+  *P~2~*   | Parcel     | &lt;polygon&gt;   | 2015-03-05   | 9999-12-31
 
 Party relationship table:
 
