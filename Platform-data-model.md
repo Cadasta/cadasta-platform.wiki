@@ -205,11 +205,11 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
 ### 3.1.2. Party table
 
-  **ID**   **Type**     **Name**
-  -------- ------------ -----------------
-  *A*      Individual   Andrew Arbor
-  *B*      Individual   Betty Boothroyd
-  *C*      Individual   Charles Chaplin
+  **ID**   | **Type**     | **Name**
+  -------- | ------------ | -----------------
+  *A*      | Individual   | Andrew Arbor
+  *B*      | Individual   | Betty Boothroyd
+  *C*      | Individual   | Charles Chaplin
 
 ### 3.1.3. Spatial unit table
 
