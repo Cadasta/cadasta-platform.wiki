@@ -76,17 +76,17 @@ The idea here is to make it possible to do the kind of "local flavour" validatio
 
 ### 2.2.1. Users, organisations and projects
 
-> **A *user* is a real person or other external entity possessing an account permitted to sign into the Cadasta platform. Users exist orthogonally to organisations and projects.**
+> A *user* is a real person or other external entity possessing an account permitted to sign into the Cadasta platform. Users exist orthogonally to organisations and projects.
 
---
+-----
 
-> **An *organisation* is the top-level entity used to manage data stored in the Cadasta platform and represents a real-world entity conducting LTPR data collection activities.**
+> An *organisation* is the top-level entity used to manage data stored in the Cadasta platform and represents a real-world entity conducting LTPR data collection activities.
 
---
+-----
 
-> **A *project* is a set of LTPR data collection activities conducted by a single organisation in a particular region and generally associated with an individual community.**
+> A *project* is a set of LTPR data collection activities conducted by a single organisation in a particular region and generally associated with an individual community.
 
---
+-----
 
 ***Oliver is doing users: just back-document when he's done.***
 
@@ -102,8 +102,9 @@ All images associated with organisations and projects are managed as resources b
 
 ### 2.2.2. Parties
 
-  A *party* is an entity which can potentially engage in tenure relationships. Parties may be individual natural persons, corporate entities, municipalities or other government entities, or groups of any combination of such entities. Parties are associated with an individual project.
-  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+> A *party* is an entity which can potentially engage in tenure relationships. Parties may be individual natural persons, corporate entities, municipalities or other government entities, or groups of any combination of such entities. Parties are associated with an individual project.
+
+-----
 
 **Party types** We need to represent individuals, groups, corporate entities and possibly other "non-natural persons" (municipalities perhaps?).  Each party will thus have a party type and an associated set of attributes, the exact set of attributes depending on the party type (an individual person has a different set of data associated with them than a corporation or a group).
 
@@ -117,8 +118,9 @@ All images associated with organisations and projects are managed as resources b
 
 ### 2.2.3. Spatial units
 
-  A *spatial unit* is a region of space, delimited by a defined boundary (which may represent the real boundary of a building or plot of land, or the legal boundary of a utility corridor or other region). Spatial units are associated with an individual project.
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+> A *spatial unit* is a region of space, delimited by a defined boundary (which may represent the real boundary of a building or plot of land, or the legal boundary of a utility corridor or other region). Spatial units are associated with an individual project.
+
+-----
 
 **Spatial unit types** A number of types of spatial units exist.  We need to be able to represent parcels, buildings, compounds, community boundaries, rights of way, utility corridors, plus possibly others (perhaps national park boundaries or logging/mineral rights concessions).  Some of the attributes of these different types will be shared, while some will be unique to the particular spatial unit type.  Each spatial unit will thus have a spatial unit type and an associated set of attributes, the exact set of attributes depending on the spatial unit type.
 
@@ -136,11 +138,13 @@ All images associated with organisations and projects are managed as resources b
 
 ### 2.2.4. Relationships
 
-  A *relationship* is a link between two or more domain entities.  Relationships may exist between two parties (*is-spouse-of*, *is-member-of*, etc.), between two spatial units (*is-contained-in*, *is-split-of*, etc.) or between a parties and a spatial unit (*freehold-right*, *tenancy-right*, *easement-restriction*, etc.).  Relationships are associated with an individual project.
-  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+> A *relationship* is a link between two or more domain entities.  Relationships may exist between two parties (*is-spouse-of*, *is-member-of*, etc.), between two spatial units (*is-contained-in*, *is-split-of*, etc.) or between a parties and a spatial unit (*freehold-right*, *tenancy-right*, *easement-restriction*, etc.).  Relationships are associated with an individual project.
 
-  A *tenure relationship* is a relationship that associates a party with a spatial unit and represents a particular kind of land tenure or property right, responsibility or restriction.  (Some tenure relationships may involve more than one party and/or more than one spatial unit.)  Tenure relationships are associated with an individual project.
-  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-----
+
+> A *tenure relationship* is a relationship that associates a party with a spatial unit and represents a particular kind of land tenure or property right, responsibility or restriction.  (Some tenure relationships may involve more than one party and/or more than one spatial unit.)  Tenure relationships are associated with an individual project.
+
+-----
 
 **Relationship types** Relationships record connections between pairs of parties, pairs of spatial units or party/spatial unit pairs.  In some cases, additional parties or spatial units may be attached to the relationship as attributes of the relationship.  Relationships are handled using many-to-many relations between the models representing the entities involved (this means that there is one relationship table in the database for each of the three relationship types: party/party, spatial unit/spatial unit and party/spatial unit).
 
@@ -160,8 +164,9 @@ All images associated with organisations and projects are managed as resources b
 
 ### 2.2.5. Resources
 
-  A *resource* is a binary file associated with a database entity.
-  ------------------------------------------------------------------
+> A *resource* is a binary file associated with a database entity.
+
+-----
 
 **Resource types** Arbitrary binary files (e.g. PDF documents, images, audio or video clips) can be uploaded and associated with platform entities.
 
@@ -171,8 +176,9 @@ All images associated with organisations and projects are managed as resources b
 
 ### 2.2.6. Questionnaire data
 
-  *Questionnaire data* represents survey responses collected from field workers.
-  --------------------------------------------------------------------------------
+> *Questionnaire data* represents survey responses collected from field workers.
+
+-----
 
 ***Mostly just copied this from the SpatialDev database schema for now, but we need to think about some things: in particular, abstracting a little from the very ODK-centric setup that SpatialDev used, thinking about other data types (especially geometry) and thinking about how we're going to make the link between questionnaire data and the party/spatial-unit/relationship view of things when we generate domain entities from ingested questionnaires.***
 
