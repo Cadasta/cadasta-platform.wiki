@@ -78,9 +78,12 @@ The idea here is to make it possible to do the kind of "local flavour" validatio
 
 > **A *user* is a real person or other external entity possessing an account permitted to sign into the Cadasta platform. Users exist orthogonally to organisations and projects.**
 
+
 > **An *organisation* is the top-level entity used to manage data stored in the Cadasta platform and represents a real-world entity conducting LTPR data collection activities.**
 
+
 > **A *project* is a set of LTPR data collection activities conducted by a single organisation in a particular region and generally associated with an individual community.**
+
 
 ***Oliver is doing users: just back-document when he's done.***
 
