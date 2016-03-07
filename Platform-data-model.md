@@ -208,7 +208,7 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
 - Freehold tenure relationship *F* representing ownership of *H* by *A*;
 
-- Tenancy tenure relationship *R~B~* representing rental of room in *H* to *B*;
+- Tenancy tenure relationship *R~<sub>B</sub>* representing rental of room in *H* to *B*;
 
 - Tenancy tenure relationship *R~C~* representing rental of room in *H* to *C*.
 
