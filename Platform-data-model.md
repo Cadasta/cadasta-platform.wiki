@@ -1,7 +1,7 @@
 1. Introduction
 ===============
 
-This document describes the initial data model design for the Cadasta platform.  These notes complement the sketch Django models on the data-model-sketches branch of the cadasta-platform repository.
+This document describes the initial data model design for the Cadasta platform.  These notes complement the sketch Django models in the [Cadasta/data-model-sketches](https://github.com/Cadasta/data-model-sketches) repository.
 
 This design is based around the following principles:
 
