@@ -208,31 +208,31 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
 - Freehold tenure relationship *F* representing ownership of *H* by *A*;
 
-- Tenancy tenure relationship *R~<sub>B</sub>* representing rental of room in *H* to *B*;
+- Tenancy tenure relationship *R<sub>B</sub>* representing rental of room in *H* to *B*;
 
-- Tenancy tenure relationship *R~C~* representing rental of room in *H* to *C*.
+- Tenancy tenure relationship *R<sub>C</sub>* representing rental of room in *H* to *C*.
 
 ### 3.1.2. Party table
 
-  **ID**   | **Type**     | **Name**
-  -------- | ------------ | -----------------
-  *A*      | Individual   | Andrew Arbor
-  *B*      | Individual   | Betty Boothroyd
-  *C*      | Individual   | Charles Chaplin
+  **ID** | **Type**   | **Name**
+  -------| ---------- | -----------------
+  *A*    | Individual | Andrew Arbor
+  *B*    | Individual | Betty Boothroyd
+  *C*    | Individual | Charles Chaplin
 
 ### 3.1.3. Spatial unit table
 
-  **ID**   | **Type**   | **Geometry**
-  -------- | ---------- | -----------------
-  *H*      | Parcel     | &lt;polygon&gt;
+  **ID** | **Type** | **Geometry**
+  ------ | -------- | -----------------
+  *H*    | Parcel   | &lt;polygon&gt;
 
 ### 3.1.4. Tenure relationship table
 
-  **ID**   | **Party**   | **Type**          | **S/U**
-  -------- | ----------- | ----------------- | ---------
-  *F*      | *A*         | Right: freehold   | *H*
-  *R~B~*   | *B*         | Right: tenancy    | *H*
-  *R~C~*   | *C*         | Right: tenancy    | *H*
+  **ID**          | **Party** | **Type**        | **S/U**
+  --------------- | --------- | --------------- | ---------
+  *F*             | *A*       | Right: freehold | *H*
+  *R<sub>B</sub>* | *B*       | Right: tenancy  | *H*
+  *R<sub>C</sub>* | *C*       | Right: tenancy  | *H*
 
 3.2. Informal settlement: "structure owners" and "tenants"
 ----------------------------------------------------------
@@ -247,70 +247,70 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
 - Community boundary spatial unit *CB* representing overall boundary of settlement;
 
-- Parties *S~1~*, *S~2~*, ...: "structure owners";
+- Parties *S<sub>1</sub>*, *S<sub>2</sub>*, ...: "structure owners";
 
-- Parcel spatial units *P~1~*, *P~2~*, ...: plots within settlement claimed by structure owners;
+- Parcel spatial units *P<sub>1</sub>*, *P<sub>2</sub>*, ...: plots within settlement claimed by structure owners;
 
-- Building spatial units *B~1~*, *B~2~*, ...: structures constructed and owned by "structure owners";
+- Building spatial units *B<sub>1</sub>*, *B<sub>2</sub>*, ...: structures constructed and owned by "structure owners";
 
-- Parties *T~1~*, *T~2~*, ...: "tenants";
+- Parties *T<sub>1</sub>*, *T<sub>2</sub>*, ...: "tenants";
 
-- Spatial unit relationships *C~1~*, *C~2~*, ...: containment of parcels *P~i~* within boundary *CB* and buildings *B~j~* within parcels;
+- Spatial unit relationships *C<sub>1</sub>*, *C<sub>2</sub>*, ...: containment of parcels *P<sub>i</sub>* within boundary *CB* and buildings *B<sub>j</sub>* within parcels;
 
-- Tenure relationships *I~1~*, *I~2~*, ...: informal ownership claims of structure owners to parcels;
+- Tenure relationships *I<sub>1</sub>*, *I<sub>2</sub>*, ...: informal ownership claims of structure owners to parcels;
 
-- Tenure relationships *O~1~*, *O~2~*, ...: ownership of structures by structure owners;
+- Tenure relationships *O<sub>1</sub>*, *O<sub>2</sub>*, ...: ownership of structures by structure owners;
 
-- Tenure relationships *R~1~*, *R~2~*, ...: rental of structures by tenants.
+- Tenure relationships *R<sub>1</sub>*, *R<sub>2</sub>*, ...: rental of structures by tenants.
 
 ### 3.2.2. Party table
 
-  **ID**   | **Type**     | **Name**
-  -------- | ------------ | -----------------------
-  *S~1~*   | Individual   | Steve Structure-Owner
-  *S~2~*   | Individual   | Sally Structure-Owner
-  *...*    | ...          | ...
-  *T~1~*   | Individual   | Terri Tenant
-  *T~2~*   | Individual   | Tony Tenant
-  *...*    | ...          | ...
+  **ID**          | **Type**   | **Name**
+  --------------- | ---------- | -----------------------
+  *S<sub>1</sub>* | Individual | Steve Structure-Owner
+  *S<sub>2</sub>* | Individual | Sally Structure-Owner
+  *...*           | ...        | ...
+  *T<sub>1</sub>* | Individual | Terri Tenant
+  *T<sub>2</sub>* | Individual | Tony Tenant
+  *...*           | ...        | ...
 
 ### 3.2.3. Spatial unit table
 
-  **ID**   | **Type**             | **Geometry**      | **Description**
-  -------- | -------------------- | ----------------- | ----------------------
-  *CB*     | Community boundary   | &lt;polygon&gt;   | Informalville
-  *P~1~*   | Parcel               | &lt;point&gt;     | n/a
-  *P~2~*   | Parcel               | &lt;point&gt;     | n/a
-  ...      | ...                  | ...               | ...
-  *B~1~*   | Building             | n/a               | Red roof, unit no. 2
-  *B~2~*   | Building             | n/a               | SW corner, near pump
-  ...      | ...                  | ...               | ...
+  **ID**          | **Type**           | **Geometry**    | **Description**
+  --------------- | ------------------ | --------------- | ----------------------
+  *CB*            | Community boundary | &lt;polygon&gt; | Informalville
+  *P<sub>1</sub>* | Parcel             | &lt;point&gt;   | n/a
+  *P<sub>2</sub>* | Parcel             | &lt;point&gt;   | n/a
+  ...             | ...                | ...             | ...
+  *B<sub>1</sub>* | Building           | n/a             | Red roof, unit no. 2
+  *B<sub>2</sub>* | Building           | n/a             | SW corner, near pump
+  ...             | ...                | ...             | ...
 
 ### 3.2.4. Spatial unit relationship table
 
-  **ID**   | **S/U 1**   | **Type**          | **S/U 2**
-  -------- | ----------- | ----------------- | -----------
-  *C~1~*   | *P~1~*      | is-contained-in   | *CB*
-  *C~2~*   | *P~2~*      | is-contained-in   | *CB*
-  ...      | ...         | ...               | ...
-  *C~3~*   | *B~1~*      | is-contained-in   | *P~1~*
-  *C~4~*   | *B~2~*      | is-contained-in   | *P~2~*
-  ...      | ...         | ...               | ...
+  **ID**          | **S/U 1**       | **Type**        | **S/U 2**
+  --------------- | --------------- | --------------- | -----------
+  *C<sub>1</sub>* | *P<sub>1</sub>* | is-contained-in | *CB*
+  *C<sub>2</sub>* | *P<sub>2</sub>* | is-contained-in | *CB*
+  ...             | ...             | ...             | ...
+  *C<sub>3</sub>* | *B<sub>1</sub>* | is-contained-in | *P<sub>1</sub>*
+  *C<sub>4</sub>* | *B<sub>2</sub>* | is-contained-in | *P<sub>2</sub>*
+  ...             | ...             | ...             | ...
 
 ### 3.2.5. Tenure relationship table
 
-  **ID**   | **Party**   | **Type**                     | **S/U**
-  -------- | ----------- | ---------------------------- | ---------
-  *I~1~*   | *S~1~*      | Right: ownership-claim       | *P~1~*
-  *I~2~*   | *S~2~*      | Right: ownership-claim       | *P~2~*
-  ...      | ...         | ...                          | ...
-  *I~3~*   | *S~1~*      | Right: structure-ownership   | *B~1~*
-  *I~4~*   | *S~2~*      | Right: structure-ownership   | *B~2~*
-  ...      | ...         | ...                          | ...
-  *I~5~*   | *T~1~*      | Right: tenancy               | *B~1~*
-  *I~6~*   | *T~2~*      | Right: tenancy               | *B~2~*
-  *I~7~*   | *T~2~*      | Right: tenancy               | *B~2~*
-  ...      | ...         | ...                          | ...
+  **ID**          | **Party**       | **Type**                   | **S/U**
+  --------------- | --------------- | -------------------------- | ---------
+  *I<sub>1</sub>* | *S<sub>1</sub>* | Right: ownership-claim     | *P<sub>1</sub>*
+  *I<sub>2</sub>* | *S<sub>2</sub>* | Right: ownership-claim     | *P<sub>2</sub>*
+  ...             | ...             | ...                        | ...
+  *I<sub>3</sub>* | *S<sub>1</sub>* | Right: structure-ownership | *B<sub>1</sub>*
+  *I<sub>4</sub>* | *S<sub>2</sub>* | Right: structure-ownership | *B<sub>2</sub>*
+  ...             | ...             | ...                        | ...
+  *I<sub>5</sub>* | *T<sub>1</sub>* | Right: tenancy             | *B<sub>1</sub>*
+  *I<sub>6</sub>* | *T<sub>2</sub>* | Right: tenancy             | *B<sub>2</sub>*
+  *I<sub>7</sub>* | *T<sub>2</sub>* | Right: tenancy             | *B<sub>2</sub>*
+  ...             | ...             | ...                        | ...
 
 3.3. Inheritance use case
 -------------------------
@@ -319,86 +319,86 @@ In all of the following examples, the "assert time" dimension of all tables is e
 
 - *A* dies. Local custom dictates that *C* inherits the parcel *P*.
 
-- *C* elects to split the parcel *P* into two parcels *P~1~* and *P~2~*, retaining ownership of *P~1~* for himself (intending to use the parcel to support himself and *B*) and giving *P~2~* to *D*.
+- *C* elects to split the parcel *P* into two parcels *P<sub>1</sub>* and *P<sub>2</sub>*, retaining ownership of *P<sub>1</sub>* for himself (intending to use the parcel to support himself and *B*) and giving *P<sub>2</sub>* to *D*.
 
 ### 3.3.1. Entities
 
 - Parties: *A*, father; *B*, mother; *C*, son; *D*, daughter;
 
-- Spatial units: initially, single parcel *P*, later split into parcels *P~1~* and *P~2~*;
+- Spatial units: initially, single parcel *P*, later split into parcels *P<sub>1</sub>* and *P<sub>2</sub>*;
 
 - Party relationships between family members;
 
-- Freehold tenure relationship, initially between *A* and *P*, later between *C* and *P*, finally between *C* and *P~1~* and between *D* and *P~2~*.
+- Freehold tenure relationship, initially between *A* and *P*, later between *C* and *P*, finally between *C* and *P<sub>1</sub>* and between *D* and *P<sub>2</sub>*.
 
 ### 3.3.2. Initial situation
 
 Party table:
 
-  **ID**   | **Type**     | **Name**   | **From**     | **To**
-  -------- | ------------ | ---------- | ------------ | ------------
-  *A*      | Individual   | Albert     | 1945-12-24   | 9999-12-31
-  *B*      | Individual   | Brenda     | 1950-06-10   | 9999-12-31
-  *C*      | Individual   | Charlie    | 1968-11-06   | 9999-12-31
-  *D*      | Individual   | Doris      | 1972-05-24   | 9999-12-31
+  **ID** | **Type**   | **Name** | **From**   | **To**
+  ------ | ---------- | -------- | ---------- | ----------
+  *A*    | Individual | Albert   | 1945-12-24 | 9999-12-31
+  *B*    | Individual | Brenda   | 1950-06-10 | 9999-12-31
+  *C*    | Individual | Charlie  | 1968-11-06 | 9999-12-31
+  *D*    | Individual | Doris    | 1972-05-24 | 9999-12-31
 
 Spatial unit table:
 
-  **ID**   | **Type**   | **Geometry**      | **From**     | **To**
-  -------- | ---------- | ----------------- | ------------ | ------------
-  *P*      | Parcel     | &lt;polygon&gt;   | 0001-01-01   | 9999-12-31
+  **ID** | **Type** | **Geometry**    | **From**   | **To**
+  ------ | -------- | --------------- | ---------- | ----------
+  *P*    | Parcel   | &lt;polygon&gt; | 0001-01-01 | 9999-12-31
 
 Party relationship table:
 
-  **ID**    | **Party 1**   | **Type**    | **Party 2**   | **From**     | **To**
-  --------- | ------------- | ----------- | ------------- | ------------ | ------------
-  *PR~1~*   | *A*           | spouse-of   | *B*           | 1966-08-13   | 9999-12-31
-  *PR~2~*   | *B*           | spouse-of   | *A*           | 1966-08-13   | 9999-12-31
-  *PR~3~*   | *C*           | child-of    | *A*           | 1968-11-06   | 9999-12-31
-  *PR~4~*   | *C*           | child-of    | *B*           | 1968-11-06   | 9999-12-31
-  *PR~5~*   | *D*           | child-of    | *A*           | 1975-05-24   | 9999-12-31
-  *PR~6~*   | *D*           | child-of    | *B*           | 1975-05-24   | 9999-12-31
+  **ID**           | **Party 1** | **Type**  | **Party 2** | **From**   | **To**
+  ---------------- | ----------- | --------- | ----------- | ---------- | ----------
+  *PR<sub>1</sub>* | *A*         | spouse-of | *B*         | 1966-08-13 | 9999-12-31
+  *PR<sub>2</sub>* | *B*         | spouse-of | *A*         | 1966-08-13 | 9999-12-31
+  *PR<sub>3</sub>* | *C*         | child-of  | *A*         | 1968-11-06 | 9999-12-31
+  *PR<sub>4</sub>* | *C*         | child-of  | *B*         | 1968-11-06 | 9999-12-31
+  *PR<sub>5</sub>* | *D*         | child-of  | *A*         | 1975-05-24 | 9999-12-31
+  *PR<sub>6</sub>* | *D*         | child-of  | *B*         | 1975-05-24 | 9999-12-31
 
 Tenure relationship table:
 
-  **ID**   | **Party**   | **Type**          | **S/U**   | **From**     | **To**
-  -------- | ----------- | ----------------- | --------- | ------------ | ------------
-  *F*      | *A*         | Right: freehold   | *P*       | 1966-07-23   | 9999-12-31
+  **ID** | **Party** | **Type**        | **S/U** | **From**   | **To**
+  ------ | --------- | --------------- | ------- | ---------- | ----------
+  *F*    | *A*       | Right: freehold | *P*     | 1966-07-23 | 9999-12-31
 
 ### 3.3.3. *A* dies, *C* inherits
 
 Party table:
 
-  **ID**   | **Type**     | **Name**   | **From**     | **To**
-  -------- | ------------ | ---------- | ------------ | ------------
-  *A*      | Individual   | Albert     | 1945-12-24   | 2015-01-21
-  *B*      | Individual   | Brenda     | 1950-06-10   | 9999-12-31
-  *C*      | Individual   | Charlie    | 1968-11-06   | 9999-12-31
-  *D*      | Individual   | Doris      | 1972-05-24   | 9999-12-31
+  **ID** | **Type**   | **Name** | **From**   | **To**
+  ------ | ---------- | -------- | ---------- | ----------
+  *A*    | Individual | Albert   | 1945-12-24 | 2015-01-21
+  *B*    | Individual | Brenda   | 1950-06-10 | 9999-12-31
+  *C*    | Individual | Charlie  | 1968-11-06 | 9999-12-31
+  *D*    | Individual | Doris    | 1972-05-24 | 9999-12-31
 
 Spatial unit table:
 
-  **ID**   | **Type**   | **Geometry**      | **From**     | **To**
-  -------- | ---------- | ----------------- | ------------ | ------------
-  *P*      | Parcel     | &lt;polygon&gt;   | 0001-01-01   | 9999-12-31
+  **ID** | **Type** | **Geometry**    | **From**   | **To**
+  ------ | -------- | --------------- | ---------- | ----------
+  *P*    | Parcel   | &lt;polygon&gt; | 0001-01-01 | 9999-12-31
 
 Party relationship table:
 
-  **ID**    | **Party 1**   | **Type**    | **Party 2**   | **From**     | **To**
-  --------- | ------------- | ----------- | ------------- | ------------ | ------------
-  *PR~1~*   | *A*           | spouse-of   | *B*           | 1966-08-13   | 2015-01-21
-  *PR~2~*   | *B*           | spouse-of   | *A*           | 1966-08-13   | 2015-01-21
-  *PR~3~*   | *C*           | child-of    | *A*           | 1968-11-06   | 2015-01-21
-  *PR~4~*   | *C*           | child-of    | *B*           | 1968-11-06   | 9999-12-31
-  *PR~5~*   | *D*           | child-of    | *A*           | 1975-05-24   | 2015-01-21
-  *PR~6~*   | *D*           | child-of    | *B*           | 1975-05-24   | 9999-12-31
+  **ID**           | **Party 1** | **Type**  | **Party 2** | **From**   | **To**
+  ---------------- | ----------- | --------- | ----------- | ---------- | ----------
+  *PR<sub>1</sub>* | *A*         | spouse-of | *B*         | 1966-08-13 | 2015-01-21
+  *PR<sub>2</sub>* | *B*         | spouse-of | *A*         | 1966-08-13 | 2015-01-21
+  *PR<sub>3</sub>* | *C*         | child-of  | *A*         | 1968-11-06 | 2015-01-21
+  *PR<sub>4</sub>* | *C*         | child-of  | *B*         | 1968-11-06 | 9999-12-31
+  *PR<sub>5</sub>* | *D*         | child-of  | *A*         | 1975-05-24 | 2015-01-21
+  *PR<sub>6</sub>* | *D*         | child-of  | *B*         | 1975-05-24 | 9999-12-31
 
 Tenure relationship table:
 
-  **ID**   | **Party**   | **Type**          | **S/U**   | **From**     | **To**
-  -------- | ----------- | ----------------- | --------- | ------------ | ------------
-  *F*      | *A*         | Right: freehold   | *P*       | 1966-07-23   | 2015-01-21
-  *G*      | *C*         | Right: freehold   | *P*       | 2015-01-21   | 9999-12-31
+  **ID** | **Party** | **Type**        | **S/U** | **From**   | **To**
+  ------ | --------- | --------------- | ------- | ---------- | ----------
+  *F*    | *A*       | Right: freehold | *P*     | 1966-07-23 | 2015-01-21
+  *G*    | *C*       | Right: freehold | *P*     | 2015-01-21 | 9999-12-31
 
 (Relationship *G* has an attribute "parent=*F*" to mark its relationship
 to the original *F* tenure relationship.)
@@ -407,43 +407,43 @@ to the original *F* tenure relationship.)
 
 Party table:
 
-  **ID**   | **Type**     | **Name**   | **From**     | **To**
-  -------- | ------------ | ---------- | ------------ | ------------
-  *B*      | Individual   | Brenda     | 1950-06-10   | 9999-12-31
-  *C*      | Individual   | Charlie    | 1968-11-06   | 9999-12-31
-  *D*      | Individual   | Doris      | 1972-05-24   | 9999-12-31
+  **ID** | **Type**   | **Name** | **From**   | **To**
+  ------ | ---------- | -------- | ---------- | ----------
+  *B*    | Individual | Brenda   | 1950-06-10 | 9999-12-31
+  *C*    | Individual | Charlie  | 1968-11-06 | 9999-12-31
+  *D*    | Individual | Doris    | 1972-05-24 | 9999-12-31
 
 Spatial unit table:
 
-  **ID**   | **Type**   | **Geometry**      | **From**     | **To**
-  -------- | ---------- | ----------------- | ------------ | ------------
-  *P*      | Parcel     | &lt;polygon&gt;   | 0001-01-01   | 2015-03-05
-  *P~1~*   | Parcel     | &lt;polygon&gt;   | 2015-03-05   | 9999-12-31
-  *P~2~*   | Parcel     | &lt;polygon&gt;   | 2015-03-05   | 9999-12-31
+  **ID**          | **Type** | **Geometry**    | **From**   | **To**
+  --------------- | -------- | --------------- | ---------- | ----------
+  *P*             | Parcel   | &lt;polygon&gt; | 0001-01-01 | 2015-03-05
+  *P<sub>1</sub>* | Parcel   | &lt;polygon&gt; | 2015-03-05 | 9999-12-31
+  *P<sub>2</sub>* | Parcel   | &lt;polygon&gt; | 2015-03-05 | 9999-12-31
 
 Party relationship table:
 
-  **ID**    | **Party 1**   | **Type**   | **Party 2**   | **From**     | **To**
-  --------- | ------------- | ---------- | ------------- | ------------ | ------------
-  *PR~4~*   | *C*           | child-of   | *B*           | 1968-11-06   | 9999-12-31
-  *PR~6~*   | *D*           | child-of   | *B*           | 1975-05-24   | 9999-12-31
+  **ID**           | **Party 1** | **Type** | **Party 2** | **From**   | **To**
+  ---------------- | ----------- | -------- | ----------- | ---------- | ----------
+  *PR<sub>4</sub>* | *C*         | child-of | *B*         | 1968-11-06 | 9999-12-31
+  *PR<sub>6</sub>* | *D*         | child-of | *B*         | 1975-05-24 | 9999-12-31
 
 Spatial unit relationship table:
 
-  **ID**   | **S/U 1**   | **Type**      | **S/U 2**   | **From**     | **To**
-  -------- | ----------- | ------------- | ----------- | ------------ | ------------
-  *S~1~*   | *P~1~*      | is-split-of   | *P*         | 2015-03-05   | 9999-12-31
-  *S~2~*   | *P~2~*      | is-split-of   | *P*         | 2015-03-05   | 9999-12-31
+  **ID**          | **S/U 1**       | **Type**    | **S/U 2** | **From**   | **To**
+  --------------- | --------------- | ----------- | --------- | ---------- | ----------
+  *S<sub>1</sub>* | *P<sub>1</sub>* | is-split-of | *P*       | 2015-03-05 | 9999-12-31
+  *S<sub>2</sub>* | *P<sub>2</sub>* | is-split-of | *P*       | 2015-03-05 | 9999-12-31
 
 Tenure relationship table:
 
-  **ID**   | **Party**   | **Type**          | **S/U**   | **From**     | **To**
-  -------- | ----------- | ----------------- | --------- | ------------ | ------------
-  *G*      | *C*         | Right: freehold   | *P*       | 2015-01-21   | 2015-03-05
-  *H~1~*   | *C*         | Right: freehold   | *P~1~*    | 2015-03-05   | 9999-12-31
-  *H~2~*   | *D*         | Right: freehold   | *P~2~*    | 2015-03-05   | 9999-12-31
+  **ID**          | **Party** | **Type**        | **S/U**         | **From**   | **To**
+  --------------- | --------- | --------------- | --------------- | ---------- | ----------
+  *G*             | *C*       | Right: freehold | *P*             | 2015-01-21 | 2015-03-05
+  *H<sub>1</sub>* | *C*       | Right: freehold | *P<sub>1</sub>* | 2015-03-05 | 9999-12-31
+  *H<sub>2</sub>* | *D*       | Right: freehold | *P<sub>2</sub>* | 2015-03-05 | 9999-12-31
 
-(Relationship *G* has an attribute "parent=*F*" to mark its relationship to the original *F* tenure relationship; relationships *H~1~* and *H~2~* have "parent=*G*" attributes.)
+(Relationship *G* has an attribute "parent=*F*" to mark its relationship to the original *F* tenure relationship; relationships *H<sub>1</sub>* and *H<sub>2</sub>* have "parent=*G*" attributes.)
 
 4. Organisation into Django apps
 ================================
