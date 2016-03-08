@@ -55,6 +55,6 @@
 - Registration
 - Utilities
 
-## Platform Other
+## Other
 - [[Reusable Components]]
 - [[Design Decisions]]
