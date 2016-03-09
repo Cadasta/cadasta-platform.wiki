@@ -13,6 +13,9 @@ This means that in the platform the public will be able to see that "clash" adde
 ###  Public/Private Organizations
 Organizations may opt to remain private.  This means that they will only be visible to its members.  The default will be public.
 
+###  Organization Logos
+We are only going to support uploaded files, not the ability to link to a url as available in the current platform.
+
 ### Adding Members to Organizations
 Org admins will need to either know the username or email address to add them to an organization.  The user will then receive an email and will accept the invitation if they are currently a member or need to register before then accepting the invitation to join the organization.
 
