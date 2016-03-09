@@ -1,43 +1,8 @@
-Setup uses Ansible for both local development and deployment to AWS.  As much of the Ansible playbooks used is shared between development and production as possible, but there are inevitable differences.
+We use Ansible for both local development and deployment to AWS.  As far as possible, we share Ansible playbooks between development and production, but there are some inevitable differences.
 
 ## Development
 
-Set up as described in [[Run for development]]:
-
-Install:
-
-- [VirtualBox](https://www.virtualbox.org/)
-- [Vagrant](https://www.vagrantup.com/)
-- [Ansible](http://www.ansible.com/) (version 2: install with PIP for a recent version)
-
-Clone the [repository](https://github.com/cadasta/cadasta-platform).
-
-Provision the VM:
-
-```
-vagrant up --provision
-```
-
-SSH into to the VM, activate the virtualenv and run the server:
-
-```
-vagrant ssh
-cd /vagrant/
-source env/bin/activate
-python cadasta/manage.py runserver
-```
-
-The platform API server is then accessible at `http://localhost:5000/` on the host.
-
-The client is also run inside the VM:
-
-```
-vagrant ssh
-cd /vagrant/app
-npm start
-```
-
-See the **Important** note below about potential pitfalls here...
+The development setup is described in [[Run for development]]:
 
 ## Production
 
@@ -98,6 +63,7 @@ The Ansible roles used for provisioning are listed in the following table:
 | webserver/common      |  X   |   X   | Install nginx |
 | webserver/development |  X   |       | Set up development site configuration |
 | webserver/production  |      |   X   | Install uWSGI; set up uWSGI emperor process; set up production site configuration; set up uWSGI |
+| testing               |  X   |       | Functional testing setup |
 
 The primary differences between development and production are:
 
@@ -106,7 +72,3 @@ The primary differences between development and production are:
 2. In development, the web server setup is simple, since it is assumed that developers will SSH into the virtual machine and start the Django development server manually.  In production, the platform Django application is managed by uWSGI, so there is a more complicated setup required to deal with this.
 
 3. To avoid storing secrets in public repositories, values need to be passed to production hosts in environment variables.  This isn't a problem in development, since everything is fixed and simple.  In production, things are more complicated.  In particular, values in the Django [config.settings.production](https://github.com/Cadasta/cadasta-platform/blob/master/cadasta/config/settings/production.py) settings files are all taken from environment variables.  These are needed in two places: first, for running the uWSGI instances that manage the Django app, and second, when Django database migrations are done, or when administrators need to perform actions on the production host.  In the first case, the environment variable settings are put into the `uwsgi.ini` file for the application.  The second case is managed by putting environment variable settings additionally into the global `/etc/environment` file, *and* by enabling these environment variables for use in SSH secure sessions (otherwise tasks run from Ansible won't pick up the values from `/etc/environment`).  (These two different approaches are needed because the initial launch of the uWSGI instances doesn't pick up a new shell environment.)
-
-## Important
-
-In order to maintain consistency between the development and production environments for the front-end code, specific version of NodeJS and NPM are installed in both instances, on the AWS instance for production and in the VM for development.  You can get into a mess when developing if the Node and NPM versions on your host system are very different from the versions used in the VM (NodeJS 5.5.0 and NPM 2).
