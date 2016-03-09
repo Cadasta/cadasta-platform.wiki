@@ -2,7 +2,7 @@ We use Ansible for both local development and deployment to AWS.  As far as poss
 
 ## Development
 
-The development setup is described in [[Run for development]]:
+The development setup is described on the [[Run for development]] page.
 
 ## Production
 
