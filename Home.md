@@ -12,7 +12,8 @@
 
 ## Examples
 
-- [[Reusable actions]]
+- [[Reusable components]]
+
 - [[Creating and handling HTTP requests]]
 - [[Links]]
 
