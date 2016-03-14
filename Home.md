@@ -24,6 +24,7 @@
 
  - [[Platform data model]]
  - [[Object life cycles]]
+ - [[API design]]
 
 ## Infrastructure
 
