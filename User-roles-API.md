@@ -113,6 +113,23 @@ POST /<api_version>/organizations/<organization_slug>/users/
 ]
 ```
 
+In the request body, role names may be omitted, in which case
+role flags default to false.  One can thus use the following to
+add user `nsmith` to project 1 as a "normal" user:
+
+```
+[
+    {
+        "username": "nsmith",
+        "roles": {
+            "projects": {
+                "id": 1,
+            }
+        }
+    }
+]
+```
+
 **Successful response**
 
 The response contains the users that have been added to the
