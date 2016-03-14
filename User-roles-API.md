@@ -52,7 +52,7 @@ Content-Type: application/json
 
 [
     {
-        "username": "p_smith,
+        "username": "p_smith",
         "first_name": "Prudence",
         "last_name": "Smith",
         "email": "user@example.com",
@@ -100,7 +100,7 @@ POST /<api_version>/organizations/<organization_slug>/users/
             "projects": {
                 "id": 1,
                 "manager": false,
-                "collector: true
+                "collector": true
             }
         }
     },
@@ -122,7 +122,7 @@ Content-Type: application/json
 {
     "added": [
         {
-            "username": "nsmith,
+            "username": "nsmith",
             "first_name": "Nicole",
             "last_name": "Smith",
             "email": "nsmith@example.com",
@@ -133,7 +133,7 @@ Content-Type: application/json
                     "id": 1,
                     "name": "Kibera",
                     "manager": false,
-                    "collector: true
+                    "collector": true
                 }
             }
         }
@@ -168,7 +168,7 @@ PATCH /<api_version>/organizations/<organization_slug>/users/<username>
         "projects": {
             "id": 1,
             "manager": false,
-            "collector: true
+            "collector": true
         }
     }
 }
@@ -181,7 +181,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-    "username": "nsmith,
+    "username": "nsmith",
     "first_name": "Nicole",
     "last_name": "Smith",
     "email": "nsmith@example.com",
@@ -192,7 +192,7 @@ Content-Type: application/json
             "id": 1,
             "name": "Kibera",
             "manager": false,
-            "collector: true
+            "collector": true
         }
     }
 }
@@ -251,7 +251,7 @@ HTTP1.1 200 Ok
 
 [
     {
-        "username": "p_smith,
+        "username": "p_smith",
         "first_name": "Prudence",
         "last_name": "Smith",
         "email": "user@example.com",
@@ -315,7 +315,7 @@ HTTP1.1 200 Ok
 {
     "added": [
         {
-            "username": "nsmith,
+            "username": "nsmith",
             "first_name": "Nicole",
             "last_name": "Smith",
             "email": "user@example.com",
@@ -327,7 +327,7 @@ HTTP1.1 200 Ok
         }
     ],
     "not_found": [
-        {"username": bmiller}
+        {"username": "bmiller"}
     ]
 }
 ```
@@ -363,7 +363,7 @@ PATCH /<api_version>/organizations/<organization_slug>/projects/<project_slug>/u
 HTTP1.1 200 Ok
 
 {
-    "username": "nsmith,
+    "username": "nsmith",
     "first_name": "Nicole",
     "last_name": "Smith",
     "email": "user@example.com",
@@ -436,7 +436,7 @@ PATCH /<api_version>/organizations/<organization_slug>/users/
             "projects": {
                 "id": 1,
                 "manager": false,
-                "collector: true
+                "collector": true
             }
         }
     },
@@ -447,7 +447,7 @@ PATCH /<api_version>/organizations/<organization_slug>/users/
             "projects": {
                 "id": 1,
                 "manager": false,
-                "collector: true
+                "collector": true
             }
         }
     }
@@ -469,7 +469,7 @@ Content-Type: application/json
 {
     "added": [
         {
-            "username": "nsmith,
+            "username": "nsmith",
             "first_name": "Nicole",
             "last_name": "Smith",
             "email": "nsmith@example.com",
@@ -480,7 +480,7 @@ Content-Type: application/json
                     "id": 1,
                     "name": "Kibera",
                     "manager": false,
-                    "collector: true
+                    "collector": true
                 }
             }
         }
