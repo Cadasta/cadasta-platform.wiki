@@ -4,9 +4,15 @@ The initial release of the platform will have a set of fixed
 permissioned roles: super-user (SU), organisation administrator (OA),
 project manager (PM), data collector (DC) and an "ordinary" project
 user (PU).  In addition, there is a "default" policy applied to all
-users that are not assigned other more specific roles.
+users: for users not assigned other more specific roles, this policy
+lists all of the permissions that the user has; for users assigned
+more specific roles as well, the default policy lists the permissions
+available to the user for all entities not covered by a more specific
+assigned policy.  (This means that the default policy should be
+assigned to all users at creation; subsequent assignment of roles to
+users supplements the permissions provided by the default policy.)
 
-These roles have the following properties:
+The roles have the following properties:
 
  * The super-user (SU) role is platform-wide: if this role is assigned
    to a user, the user acquires wide permissions for all entities
