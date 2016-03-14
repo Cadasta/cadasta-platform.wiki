@@ -3,8 +3,11 @@
 ## General remarks
 
 This documents outlines the API design for user management. The
-concepts are based on the organization wireframes and the static user
-roles the platform is going to support initially.
+concepts are based on the
+[organization wireframes](https://github.com/Cadasta/cadasta-platform/issues/52)
+and the
+[static user roles](https://github.com/Cadasta/cadasta-platform/issues/8)
+the platform is going to support initially.
 
 Some of the endpoints have already been implemented with the
 organization API, but need to be extended to support assignment and
@@ -273,7 +276,7 @@ HTTP1.1 200 Ok
      - The user has no access to the organization or organization.
 
 
-#### Add new user roles to a project
+#### Add new users to a project with specified roles
 
 **Request**
 
@@ -381,7 +384,7 @@ HTTP1.1 200 Ok
  * 403 Forbidden: The user is not allowed to list users in the project.
  * 404 Not found:
      - The organization or project was not found.
-     - The user has no access to the organization or organization.
+     - The user has no access to the organization or project.
 
 
 #### Remove a single user from a project
