@@ -1,6 +1,6 @@
 Reusable components are defined here and will be used throughout the platform.
 
-## Single organization or project page navigation stucture
+## Single org or project page navigation stucture
 
 * [Wireframe](https://drive.google.com/file/d/0BzpiEtMtHC3rZVlLb3QxNWVrejg/view)
 
