@@ -45,7 +45,7 @@ specified organisation, and numbers refer to notes below the table.
 | `org.users.add`            |    X   |    O   |        |        |        |        |
 | `org.users.remove`         |    X   |    O   |        |        |        |        |
 |                            |        |        |        |        |        |        |
-| *Projects*                 |        |        |        |        |        |        |
+| *Projects*                 | **SU** | **OA** | **PM** | **DC** | **PU** |  None  |
 | `project.list`             |    X   |    X   |    X   |    X   |    X   |    X   |
 | `project.view`             |    X   |    X   |    X   |    X   |    X   |    X   |
 | `project.view_private`     |    X   |    O   |    2   |        |        |        |
@@ -60,7 +60,7 @@ specified organisation, and numbers refer to notes below the table.
 | `project.resources.create` |    X   |    O   |    P   |    P   |        |        |
 | `project.resources.delete` |    X   |    O   |    P   |    P   |        |        |
 |                            |        |        |        |        |        |        |
-| *Users* (3)                |        |        |        |        |        |        |
+| *Users* (3)                | **SU** | **OA** | **PM** | **DC** | **PU** |  None  |
 | `user.list`                |    X   |        |        |        |        |        |
 | `user.update`              |    X   |        |        |        |        |        |
 
