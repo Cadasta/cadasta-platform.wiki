@@ -12,8 +12,7 @@
 
 ## Examples
 
-- [[Reusable components]]
-
+- [[Reusable actions]]
 - [[Creating and handling HTTP requests]]
 - [[Links]]
 
@@ -59,5 +58,5 @@
 - Utilities
 
 ## Other
-- [[Reusable table ]]
+- [[Reusable components]]
 - [[Design decisions]]
