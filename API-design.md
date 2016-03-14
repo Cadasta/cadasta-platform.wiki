@@ -26,3 +26,14 @@ how the API works is the source code itself.
  - [[Questionnaires API]]
 
 ## General principles
+
+### Versioning
+
+API endpoints must be signed with an API version:
+
+```
+https://api.{host}/{api_version}/…
+```
+
+We will start with `v1` and increase versions later when we introduce
+breaking changes to the API.
