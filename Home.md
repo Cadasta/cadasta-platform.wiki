@@ -12,7 +12,7 @@
 
 ## Examples
 
-- [[Reusable actions]]
+- [[Reusable table actions - search, sort, etc.]]
 - [[Creating and handling HTTP requests]]
 - [[Links]]
 
