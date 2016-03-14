@@ -25,6 +25,7 @@
  - [[Platform data model]]
  - [[Object life cycles]]
  - [[API design]]
+ - [[Permissioning policies]]
 
 ## Infrastructure
 
