@@ -1,5 +1,3 @@
-# Organisations API
-
 ## API endpoints
 
 #### List all organisations

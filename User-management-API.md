@@ -1,5 +1,3 @@
-# User management API
-
 ## General remarks
 
 This set of API endpoints are intended for privileged users only,

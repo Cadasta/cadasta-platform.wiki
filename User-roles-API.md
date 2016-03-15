@@ -1,5 +1,3 @@
-# User roles API
-
 ## General remarks
 
 This documents outlines the API design for user management. The
