@@ -51,7 +51,7 @@
 
 ## User Flows and Wireframes
 - 1.0 Dashboard
-- 2.0 Projects
+- [[2.0 Projects]]
 - [[3.0 Organizations]]
 - [[4.0 Users]]
 - Registration
