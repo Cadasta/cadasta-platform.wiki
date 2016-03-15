@@ -1,5 +1,3 @@
-# API design
-
 ## Introduction
 
 The API documentation linked here is *design* documentation.  Final
