@@ -1,5 +1,3 @@
-# Permissioning policies
-
 The initial release of the platform will have a set of fixed
 permissioned roles: super-user (SU), organisation administrator (OA),
 project manager (PM), data collector (DC) and an "ordinary" project
