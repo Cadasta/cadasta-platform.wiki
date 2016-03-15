@@ -67,7 +67,7 @@ specified organisation, and numbers refer to notes below the table.
 | `project.resources.delete` |    X   |    O   |    P   |    P   |        |        |
 |                            |        |        |        |        |        |        |
 | *Users* (3)                | **SU** | **OA** | **PM** | **DC** | **PU** |  None  |
-| `user.list`                |    X   |        |        |        |        |        |
+| `user.view`                |    X   |        |        |        |        |        |
 | `user.update`              |    X   |        |        |        |        |        |
 
 1. Any user can create a new organisation.  When a new organisation is
