@@ -54,7 +54,7 @@
 - [[2.0 Projects]]
 - [[3.0 Organizations]]
 - [[4.0 Users]]
-- [[5.0 Data]]
+- [[5.0 Records]]
 - [[6.0 Questionnaires]]
 - [[7.0 Resources]]
 - Registration
