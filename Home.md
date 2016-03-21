@@ -54,6 +54,8 @@
 - [[2.0 Projects]]
 - [[3.0 Organizations]]
 - [[4.0 Users]]
+- [[5.0 Data]]
+- [[6.0 Questionnaires]]
 - Registration
 - Utilities
 
