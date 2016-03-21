@@ -56,6 +56,7 @@
 - [[4.0 Users]]
 - [[5.0 Data]]
 - [[6.0 Questionnaires]]
+- [[7.0 Resources]]
 - Registration
 - Utilities
 
