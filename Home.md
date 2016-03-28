@@ -57,6 +57,7 @@
 - [[5.0 Records]]
 - [[6.0 Questionnaires]]
 - [[7.0 Resources]]
+- [[8.0 Data Import]]
 - Registration
 - Utilities
 
