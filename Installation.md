@@ -16,23 +16,14 @@ For development, we recommend running both server- and client-side components wi
    ```
 The provisioning provides everything required for both server- and client-side components.
 
-### Running the development servers
+### Running the development server
 
-To run the REST API server, SSH into the virtual machine, activate the Python virtual environment and start the Django development server:
-
-```
-vagrant ssh
-cd /vagrant
-source /opt/cadasta/env/bin/activate
-python cadasta/manage.py runserver
-```
-
-To run the development server for the client-side components, SSH into the virtual machine and use the NPM task runner to run the Webpack development server:
+To run the Django server, SSH into the virtual machine (this automatically activates the Python virtual environment) and start the Django development server:
 
 ```
 vagrant ssh
-cd /vagrant/app
-npm start
+cd cadasta
+./runserver
 ```
 
-Once the Webpack development server reports that its Javascript bundle is ready (this takes a few seconds when the server is started), the Cadasta platform front page will be accessible on the host machine at `http://localhost:8080/`.
+Once the Django development server is running, the Cadasta platform front page will be accessible on the host machine at `http://localhost:8000/`.

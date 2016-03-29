@@ -1,5 +1,7 @@
 #### What is functional testing?
 
+**This is obsolete.  I'll fix it in a day or two.**
+
 The back-end and front-end tests test individual components of the Cadasta platform, ensuring that they work in isolation.  Functional testing is intended to test how all of these components work together, simulating a user's interactions with the platform from the browser through the front-end Javascript code right to the back-end and to a live test database.
 
 We use [Selenium](http://docs.seleniumhq.org/) and [PhantomJS](http://phantomjs.org/) for functional testing.  Selenium is a framework that allows a program to drive a web browser: to click on links, to determine what elements appear on web pages, to wait for new pages to load, and so on.  PhantomJS is a "headless" browser that runs without displaying web pages to a screen, but is otherwise identical in function to a "normal" browser like Firefox or Chrome.  Together, these two utilities allow us to run scripted tests against the platform to determine whether the site behaves as expected from a user's perspective.
