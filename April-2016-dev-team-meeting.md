@@ -2,7 +2,7 @@
 <br>
 **Where:** Washington, DC
 <br>
-**Attending:** Alexis, Chandra, Erick, Eugene, Ian, Kate, Lindsey, Oliver
+**Attending:** Alexis, Chandra, Erick, Justin, Ian, Kate, Lindsey, Oliver
 
 ### Goals
 
