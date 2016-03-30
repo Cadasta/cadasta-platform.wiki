@@ -17,6 +17,9 @@ Arrivals
 * 15:15 - 16:30 - Agenda based on input during brainstorm
 * 16:30 - 17:00 - Mini Sprint Planning for Wednesday/Thursday
 
+**Process for Agenda Brainstorm**
+Everyone will be given Post-It notes at the beginning of the day. If there is something you think we should do/discuss/work-on that is not currently outlined it goes on its own note. These should be framed in something that could have a result. During lunch everyone will be given 4 stickers to put on the Post-It notes they think are most important to schedule. This process will be repeated for Friday. 
+
 # Wednesday
 * 9:00 - 12:00 - Sprinting
 * 12:00 - 13:00 - Lunch
