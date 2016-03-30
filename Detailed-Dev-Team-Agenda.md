@@ -35,6 +35,8 @@ Everyone will be given Post-It notes at the beginning of the day. If there is so
 * 17:00 - 17:15 - End of Day Check-in
 
 # Friday
-* 9:00 - 9:15
-
+* 9:00 - 10:00 - Sprint 4 Planning Meeting
+* 10:00 - 12:00 - Agenda based on "brainstorm"
+* 12:00 - 13:00 - Lunch
+* 13:00 - 13:30 - Week Check-in
 * 1:30 - ? - First Departures
