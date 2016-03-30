@@ -9,6 +9,14 @@
  - Project map view
  - Map tools (map editing, clustering, polygon layer display, etc.)
 
+### Agenda
+[[Detailed Agenda]]
+* Monday: everyone arrives
+* Tuesday: Workshop
+* Wednesday: Sprint Day 1
+* Thursday: Sprint Day 2
+* Friday: Workshop/Departure
+
 ### Resources
 
  - [Leaflet](http://leafletjs.com)
