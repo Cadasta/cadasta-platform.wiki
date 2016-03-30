@@ -14,8 +14,8 @@ Arrivals
 * 12:00 - 13:00 - Lunch ('vote' on afternoon agenda pieces)
 * 13:00 - 15:00 - Agenda based on input during brainstorm
 * 15:00 - 15:15 - Break
-* 15:15 - 17:00 - Agenda based on input during brainstorm
-
+* 15:15 - 16:30 - Agenda based on input during brainstorm
+* 16:30 - 17:00 - Mini Sprint Planning for Wednesday/Thursday
 
 # Wednesday
 
