@@ -63,7 +63,7 @@
   * [2.5 Reports](2.5 Project Reports)
 * [[3.0 Organizations]]
 * [[4.0 Users]]
-* [[5.0 Surveys]]
+* [[5.0 Questionnaires]]
 * 6.0 User Account
 * R.0 Registration
 * Utilities
