@@ -59,8 +59,8 @@
   * [2.1 Overview](2.1 Project Overview)
   * [2.2 Records](2.2 Project Records)
   * [2.3 Resources](2.3 Project Resources)
-  * [2.4 Activity Feed](2.4 Project Activity Feed)
-  * [2.5 Reports](2.5 Project Reports)
+  * [2.4 Reports](2.4 Project Reports)
+  * [2.5 Activity Feed](2.5 Project Activity Feed)
 * [[3.0 Organizations]]
 * [[4.0 Users]]
 * [[5.0 Questionnaires]]
