@@ -25,11 +25,14 @@ Everyone will be given Post-It notes at the beginning of the day. If there is so
 * 9:00 - 12:00 - Sprinting
 * 12:00 - 13:00 - Lunch
 * 13:00 - 17:00 - Sprinting
+* 17:00 - 17:15 - End of Day Check-in
 
 # Thursday
 * 9:00 - 12:00 - Sprinting
 * 12:00 - 13:00 - Lunch
-* 13:00 - 17:00 - Sprinting
+* 13:00 - 16:45 - Sprinting
+* 16:45 - 17:00 - Agenda "re-brainstorm" for Friday (anything we missed we **must** do before leaving?)
+* 17:00 - 17:15 - End of Day Check-in
 
 # Friday
 * 9:00 - 9:15
