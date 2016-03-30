@@ -50,21 +50,23 @@
 
 # Design
 
+[Platform Site Map](https://drive.google.com/open?id=0BzpiEtMtHC3rUHlwcmRFME5ZbGs)
+
 ## User Flows and Wireframes
-- 1.0 Dashboard
-- [[2.0 Projects]]
--- [[2.1 Project Overview]]
--- [[2.2 Records]]
--- [[2.3 Field Data]]
--- [[2.4 Resources]]
--- 2.5 Project Activity Feed
--- 2.6 Project Reports
-- [[3.0 Organizations]]
-- [[4.0 Users]]
-- [[5.0 Surveys]]
-- 6.0 User Account
-- R.0 Registration
-- Utilities
+* 1.0 Dashboard
+* [[2.0 Projects]]
+* [[2.1 Project Overview]]
+* [[2.2 Records]]
+* [[2.3 Field Data]]
+* [[2.4 Resources]]
+* 2.5 Project Activity Feed
+* 2.6 Project Reports
+* [[3.0 Organizations]]
+* [[4.0 Users]]
+* [[5.0 Surveys]]
+* 6.0 User Account
+* R.0 Registration
+* Utilities
 
 ## Other
 - [[Reusable components]]
