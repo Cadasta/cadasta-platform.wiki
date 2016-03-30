@@ -10,7 +10,7 @@
  - Map tools (map editing, clustering, polygon layer display, etc.)
 
 ### Agenda
-[[Detailed Agenda]]
+[[Detailed Dev Team Agenda]]
 * Monday: everyone arrives
 * Tuesday: Workshop
 * Wednesday: Sprint Day 1
