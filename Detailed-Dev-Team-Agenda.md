@@ -4,8 +4,18 @@ Agenda for April 4th - 8th 2016 Dev Team Meeting
 Arrivals
 
 # Tuesday
-9:00 - 9:15 - Arrival and settle in at OpenGov Hub
-9:15 - 9:30 - Intros
+* 9:00 - 9:15 - Arrival and settle in at OpenGov Hub
+* 9:15 - 9:30 - Intros
+* 9:30 - 10:15 - Development Environment Walk Thru
+* 10:15 - 10:30 - Break
+* 10:30 - 11:00 - Outline Current Development Process and Note Missing Pieces
+* 11:00 - 11:45 - Design Desired Development Process
+* 11:45 - 12:00 - Afternoon Agenda Brainstorm
+* 12:00 - 13:00 - Lunch ('vote' on afternoon agenda pieces)
+* 13:00 - 15:00 - Agenda based on input during brainstorm
+* 15:00 - 15:15 - Break
+* 15:15 - 17:00 - Agenda based on input during brainstorm
+
 
 # Wednesday
 
