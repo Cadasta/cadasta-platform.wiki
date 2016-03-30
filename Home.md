@@ -4,6 +4,7 @@
 
 - [[Contributing Style Guide]]
 - [[Git workflow]]
+- [[Code layout]]
 
 ## Install and running
 
