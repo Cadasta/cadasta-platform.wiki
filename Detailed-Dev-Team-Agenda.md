@@ -18,7 +18,13 @@ Arrivals
 * 16:30 - 17:00 - Mini Sprint Planning for Wednesday/Thursday
 
 # Wednesday
+* 9:00 - 12:00 - Sprinting
+* 12:00 - 13:00 - Lunch
+* 13:00 - 17:00 - Sprinting
 
 # Thursday
+* 9:00 - 12:00 - Sprinting
+* 12:00 - 13:00 - Lunch
+* 13:00 - 17:00 - Sprinting
 
 # Friday
