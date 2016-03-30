@@ -51,7 +51,8 @@
 # Design
 
 [Platform Site Map](https://drive.google.com/open?id=0BzpiEtMtHC3rUHlwcmRFME5ZbGs)
-[Future Features]
+
+[[Future Features]]
 
 ## User Flows and Wireframes
 * 1.0 Dashboard
