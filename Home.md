@@ -24,7 +24,7 @@
 ## Architecture
 
  - [[Platform data model]]
- - [[Object life cycles]]
+ - [[Object-life-cycles(Archive-and-Delete)]]
  - [[API design]]
  - [[Permissioning policies]]
 
