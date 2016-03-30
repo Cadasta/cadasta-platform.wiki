@@ -59,8 +59,8 @@
 * [[2.2 Records]]
 * [[2.3 Field Data]]
 * [[2.4 Resources]]
-* 2.5 Project Activity Feed
-* 2.6 Project Reports
+* [[2.5 Project Activity Feed]]
+* [[2.6 Project Reports]]
 * [[3.0 Organizations]]
 * [[4.0 Users]]
 * [[5.0 Surveys]]
