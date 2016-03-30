@@ -54,7 +54,7 @@
 * [[Future Features]]
 
 ## User Flows and Wireframes
-* 1.0 Dashboard
+* [[1.0 Dashboard]]
 * [[2.0 Projects]]
   * [2.1 Overview](2.1 Project Overview)
   * [2.2 Records](2.2 Project Records)
