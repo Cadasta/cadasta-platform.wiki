@@ -27,7 +27,7 @@ token =
 username = <your-transifex-username>
 ```
 
-3. *Copy* your `~/.transifexrc` to the top-level directory of your
+3. **COPY** your `~/.transifexrc` to the top-level directory of your
 working copy of the `cadasta-platform` repository.  (You don't need to
 worry about exposing your Transifex login credentials this way by
 accidentally pushing your `.transifexrc` to GitHub: I've set Git up to
