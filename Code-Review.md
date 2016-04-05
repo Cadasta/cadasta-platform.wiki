@@ -1,0 +1,6 @@
+- Tests pass (unit + functional)
+- 100% test coverage
+- Feature branch rebased and squashed?
+- Code quality (DRY, PEP-8 linting passes)
+- Documentation 
+-- Inline comments
