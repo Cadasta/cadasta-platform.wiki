@@ -1,12 +1,12 @@
-Read the requirements, do you have questions?
-Are there any dependencies to develop this feature?
-Is design work missing?
-What are the outliers?
-What pages do we need to add?
-What API endpoints do we need to add?
-Do we need to change the data model?
-Do we need to add actions or permission types?
-Do we need to adopt/add new forms/serializers?
-Are there any data migrations? (for the first release no migrations)
+* Read the requirements, do you have questions?
+* Are there any dependencies to develop this feature?
+* Is design work missing?
+* What are the outliers?
+* What pages do we need to add?
+* What API endpoints do we need to add?
+* Do we need to change the data model?
+* Do we need to add actions or permission types?
+* Do we need to adopt/add new forms/serializers?
+* Are there any data migrations? (for the first release no migrations)
 
 
