@@ -1,2 +1,3 @@
- - [[Sprint planning]]
- - [[Task Breakdown]]
+- [[Task Breakdown]]
+- [[Sprint planning]]
+- [[Design Review]]
