@@ -1,8 +1,6 @@
-### Sprint planning
+**Inputs**: Backlog (tasks and time estimates)
 
-Inputs: Backlog (tasks and time estimates)
-
-Outputs: Assignments, reviewers, shelved tasks
+**Outputs**: Assignments, reviewers, shelved tasks
 
 #### Spreadsheet preparation
 
