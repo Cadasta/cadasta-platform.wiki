@@ -11,3 +11,5 @@ To Do:
 - [[Requirements Approval]] (Dev and Originator)
 - [[Final Sign-off]] (PO and Dev)
 - [[Release Sign-off]] (UAT/Originator)
+
+![Workflow](workflow.jpg)
