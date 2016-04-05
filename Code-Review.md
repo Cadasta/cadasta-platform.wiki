@@ -3,5 +3,5 @@
 - Feature branch rebased and squashed?
 - Code quality (DRY, PEP-8, linting passes)
 - Documentation: Doc strings/inline comments, Document external requirements (dependencies, licenses), API documentation, Standalone components, External docs (new configs)
-- Are all requirements met
+- Are all requirements met?
 - Sufficient test cases?
