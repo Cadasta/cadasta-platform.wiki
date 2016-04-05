@@ -16,4 +16,8 @@ Guideline Questions:
 * Do we need to adopt/add new forms/serializers?
 * Are there any data migrations? (for the first release no migrations)
 
+Sign-off
+* Will go into the weekly newsletter
+* Additional person other than creator needs to review
+
 
