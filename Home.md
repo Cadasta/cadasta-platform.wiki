@@ -20,6 +20,7 @@
 ## Meetings
 
  - [[April 2016 dev team meeting]]
+ - [[Development process guide]]
 
 ## Architecture
 
