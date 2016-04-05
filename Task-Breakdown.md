@@ -1,3 +1,9 @@
+Template:
+* Summary
+* Links to requirements and functional testing script
+- Acceptance criteria
+- Task list (including tests)
+
 Guideline Questions:
 * Read the requirements, do you have questions?
 * Are there any dependencies to develop this feature?
