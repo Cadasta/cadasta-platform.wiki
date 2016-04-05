@@ -16,6 +16,6 @@
 
 #### Sprint planning meeting
 
- * Check that assignees are OK with time estimates
+ * Check that assignees are OK with time estimates; possibly reassign
  * Assignees to explain tasks to team
  * **Assign ticket to assignee** on GitHub; **note reviewer** in GitHub issue.
