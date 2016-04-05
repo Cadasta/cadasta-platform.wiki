@@ -1,0 +1,8 @@
+- Initial Feature Description (PO)
+--------------------------------------------------
+- Detailed Feature Description (PO)
+- User Stories (PO)
+- Ancillary Information (PO + Dev)
+- Wireframes (UX) (sign-off by PO)
+---------------Approved----------------------------
+- Functional Test (Dev) (Scripts + Instrumentation)
