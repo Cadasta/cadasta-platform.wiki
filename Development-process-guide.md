@@ -8,3 +8,6 @@
 
 To Do:
 - [[Functional Test Checklist]] (Ian will do first time through process)
+- [[Requirements Approval]] (Dev and Originator)
+- [[Final Sign-off]] (PO and Dev)
+- [[Release Sign-off]] (UAT/Originator)
