@@ -1,6 +1,7 @@
 - [[Requirements Template]]
 - [[Task Breakdown]]
 - [[Sprint planning]]
+- [[Code Review]]
 - [[Design Review]]
 
 
