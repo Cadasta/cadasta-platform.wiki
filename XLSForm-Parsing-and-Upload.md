@@ -1,4 +1,4 @@
-Org Admins should be able to create XLSForms and Upload them to the Cadasta Platform when creating project to define the data schema of their project and create mobile data collection forms. 
+****Org Admins should be able to create XLSForms and Upload them to the Cadasta Platform when creating project to define the data schema of their project and create mobile data collection forms. 
 
 # Detailed Description
 Users need to be able to upload data into Cadasta from GeoODK. GeoODK uses the XLSForms standard in the creation of its mobile survey forms. When creating a project (for version 1 release) it is required you upload an XLSForm in order to define the data schema of your project. Cadasta will provide default forms for users to use (for the initial release this will be via a github project of survey forms). 
@@ -10,7 +10,7 @@ Users need to be able to upload data into Cadasta from GeoODK. GeoODK uses the X
 4. XLSForm is parsed and project data schema is created
 
 # Ancillary Information
-For version 1 XLSForms _must_ be uploaded as part of project creation. 
+For version 1 XLSForms **must** be uploaded as part of project creation. 
 
 # Wireframes
 Project Creation Wireframes
