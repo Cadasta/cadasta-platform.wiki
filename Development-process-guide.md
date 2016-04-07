@@ -13,3 +13,5 @@ To Do:
 - [[Release Sign-off]] (UAT/Originator)
 
 ![Workflow](workflow.jpg)
+
+![Workflow](development-process.svg)
