@@ -21,4 +21,6 @@ Sign-off
 * Will go into the weekly newsletter
 * Additional person other than creator needs to review
 
+**Note:**Often in the task list there will need to be parallel tasks for the API Views and the UI Templates
+
 
