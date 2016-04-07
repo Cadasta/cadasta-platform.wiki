@@ -10,6 +10,7 @@ Users need to be able to upload data into Cadasta from GeoODK. GeoODK uses the X
 4. XLSForm is parsed and project data schema is created
 
 # Ancillary Information
+For version 1 XLSForms _must_ be uploaded as part of project creation. 
 
 # Wireframes
 Project Creation Wireframes
