@@ -12,6 +12,6 @@ To Do:
 - [[Final Sign-off]] (PO and Dev)
 - [[Release Sign-off]] (UAT/Originator)
 
-![Workflow](workflow.jpg)
-
-![Workflow](development-process.svg)
+<object data="development-process.svg" type="image/svg+xml">
+  <img src="workflow.jpg" />
+</object>
