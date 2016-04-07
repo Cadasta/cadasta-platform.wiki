@@ -13,5 +13,5 @@ To Do:
 - [[Release Sign-off]] (UAT/Originator)
 
 <object data="development-process.svg" type="image/svg+xml">
-  <img src="workflow.jpg" />
+  <img src="development-process.png" />
 </object>
