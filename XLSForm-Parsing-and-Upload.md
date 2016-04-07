@@ -8,8 +8,15 @@ Users need to be able to upload data into Cadasta from GeoODK. GeoODK uses the X
 1. Org admin selects "Create New Project"
 2. Org admin enters detailed project information including uploads XLSForm
 3. After Org admin has finished creating project they press "save"
-4. XLSForm is parsed and project data schema is created
+4. XLSForm is parsed and project attribute schema is created
 
+## Re-Upload Form
+1. Org admin/Project Admin selects "Edit Project Details"
+2. Org admin/Project Admin selects "Reupload XLSForm"
+3. Org admin/Project Admin selects "Save"
+4. XLSForm is parsed and project attribute schema is updated
+
+**Note:**XLSForms that change the field type the user should be warned that they can't change the field type.
 
 
 # Ancillary Information
