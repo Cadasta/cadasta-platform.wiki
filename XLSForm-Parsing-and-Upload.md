@@ -20,7 +20,7 @@ Users need to be able to upload data into Cadasta from GeoODK. GeoODK uses the X
 
 
 # Ancillary Information
-* Version 1: XLSForms **must** be uploaded as part of project creation. 
+* Version 1: XLSForms **must** be uploaded as part of project creation. User can upload one form per project; future versions will support more forms per projects, this should be considered when implementing the data model.
 * Version 2: Users will be able to reupload forms to add additional fields to the project data schema
 * This process also will create mobile data collection forms for GeoODK
 
