@@ -1,4 +1,5 @@
 - Has it been successfully deployed to staging?
+- Does DevOps have monitoring scripts ready/in-place?
 - Does it match the business requirements as expected? (UAT approved by originator)
 - Does it pass unit testing?
 - Does it pass functional testing?
