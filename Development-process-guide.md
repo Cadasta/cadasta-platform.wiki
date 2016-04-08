@@ -1,6 +1,6 @@
 - [[Requirements Template]]
-- [[Requirements Approval]] (Dev and Originator)
 - [[Functional Test Checklist]]
+- [[Requirements Approval]] (Dev and Originator)
 - [[Task Breakdown]]
 - [[Sprint planning]]
 - [[Code Review]]
