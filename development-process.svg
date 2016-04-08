@@ -15,7 +15,7 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.91 r13725"
-   sodipodi:docname="workflow.svg">
+   sodipodi:docname="development-process.svg">
   <defs
      id="defs4">
     <marker
@@ -263,7 +263,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.1839894"
-     inkscape:cx="526.1811"
+     inkscape:cx="525.3365"
      inkscape:cy="372.04724"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -283,7 +283,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -293,14 +293,14 @@
      id="layer1"
      transform="translate(0,-308.26772)">
     <rect
-       style="fill:#a4f6aa;fill-opacity:1;stroke:none;stroke-width:3;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#f6eca4;fill-opacity:1;stroke:none;stroke-width:3;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect13752-8"
        width="245.77922"
        height="642.74219"
        x="456.0069"
        y="339.96405" />
     <rect
-       style="fill:#f6a4a4;fill-opacity:1;stroke:none;stroke-width:1.99999976;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#a4a9f6;fill-opacity:1;stroke:none;stroke-width:1.99999976;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect4256-2-08"
        width="118.3544"
        height="40.650986"
@@ -329,7 +329,7 @@
          sodipodi:role="line"
          id="tspan3354"
          x="377.53717"
-         y="680.73724"></tspan></text>
+         y="680.73724" /></text>
     <g
        id="g13807"
        transform="translate(154,-69.869969)">
@@ -499,7 +499,7 @@
          style="fill:none;stroke:#000000;stroke-width:1.99999988;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     </g>
     <rect
-       style="fill:#f6a4a4;fill-opacity:1;stroke:none;stroke-width:3;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#a4a9f6;fill-opacity:1;stroke:none;stroke-width:3;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect13752"
        width="260.98209"
        height="641.89758"
@@ -785,7 +785,7 @@
        id="path13173-77"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#f6a4a4;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#a4a9f6;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 632.95105,768.06017 146.11617,0"
        id="path14885"
        inkscape:connector-curvature="0" />
@@ -801,7 +801,7 @@
          x="466.55969"
          y="366.00397">Release cycle</tspan></text>
     <rect
-       style="fill:#a4f6aa;fill-opacity:1;stroke:none;stroke-width:1.99999976;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#f6eca4;fill-opacity:1;stroke:none;stroke-width:1.99999976;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect4256-2-04-9"
        width="192.67938"
        height="40.650986"
@@ -821,7 +821,7 @@
          x="209.20593"
          y="783.44568">RELEASE CYCLE</tspan></text>
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#a4f6aa;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#f6eca4;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 389.2146,776.1654 103.04146,0"
        id="path14885-1"
        inkscape:connector-curvature="0" />
