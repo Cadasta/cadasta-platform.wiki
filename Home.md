@@ -10,6 +10,7 @@
 
 - [[Installation]]
 - [[Run for development]]
+- [[Loading test data]]
 
 ## Examples
 
