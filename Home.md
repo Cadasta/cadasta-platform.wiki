@@ -1,3 +1,9 @@
+# You shouldn't be using this wiki any more!
+
+Instead, go to https://devwiki.corp.cadasta.org/
+
+---------------------
+
 # Development
 
 ## Contributing
