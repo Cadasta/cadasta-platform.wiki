@@ -96,7 +96,7 @@ The data download from `naturalearthdata.com` that we use for country boundaries
 
 ## Permissions policies
 
-I've updated the [Permissioning policies]() wiki page based on the current JSON policy documents.  Some of these may be wrong, so it might be a good idea for people to take a look.  The actions listed on that page are taken from the lists of actions registered by Django models enabled for `django-tutelary` permissioning, so they correspond exactly to what is in the code.  **[Ian]** 
+I've updated the [Permissioning policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies) wiki page based on the current JSON policy documents.  Some of these may be wrong, so it might be a good idea for people to take a look.  The actions listed on that page are taken from the lists of actions registered by Django models enabled for `django-tutelary` permissioning, so they correspond exactly to what is in the code.  **[Ian]** 
 
 ## GDAL/OGR installation
 [PR#523](https://github.com/Cadasta/cadasta-platform/pull/523) adds Shapefile exports, which in turn requires [GDAL](http://gdal.org/). Make sure you provision your VM to install GDAL.
@@ -131,7 +131,7 @@ Anyway, the end result is that Travis builds are faster, which is something no-o
 
 ## Handling files in tests
 
-[PR #514](https://github.com/Cadasta/cadasta-platform/pull/514) changed the handling of files in tests: Files that were created during a test are always removed after the test. That way, we make sure that a file created in one test does not affect another test. For instance, there were cases where a test just passed because a file required for the test was still available from another test. I introduced a pytest fixture that takes care of creating and removing directories (and files) is tests. It's usage is documented in [Best practices for back end testing](https://devwiki.corp.cadasta.org/Best%20practices%20for%20back%20end%20testing#handling-files).
+[PR #514](https://github.com/Cadasta/cadasta-platform/pull/514) changed the handling of files in tests: Files that were created during a test are always removed after the test. That way, we make sure that a file created in one test does not affect another test. For instance, there were cases where a test just passed because a file required for the test was still available from another test. I introduced a pytest fixture that takes care of creating and removing directories (and files) is tests. It's usage is documented in [Best practices for back end testing](https://github.com/Cadasta/cadasta-platform/wiki/Best-practices-for-back-end-testing#handling-files).
 
 <br>
 <br>
@@ -225,7 +225,7 @@ It’s also recommended to write a specific mixing for the model class (e.g. loc
 A [fork of pyxform](https://github.com/Cadasta/pyxform) has been created and released to the Python Package Index under the name `pyxform-cadasta`. So far, no changes to the original code have been added. The reason behind creating our own fork and releasing it to PyPI is simply the latest release dates back to August 2014, even though there have been significant contributions to pyxform since then. While the official release from August 2014 breaks, the latest version on master doesn't. We need a stable releases of all our dependencies and we need to able to track upgrades of our dependencies to develop and run the platform, hence this custom release was created. **[Oliver]**
 
 ### Requirements Updates
-Initial requirements for the [GeoODK Api]() have been posted. It will be submitted to Jon Nordling for feedback and to determine if he can do the integration. **[Kate]** 
+Initial requirements for the [GeoODK Api](https://github.com/Cadasta/cadasta-platform/wiki/GeoODK-Api) have been posted. It will be submitted to Jon Nordling for feedback and to determine if he can do the integration. **[Kate]** 
 
 <br>
 <br>
