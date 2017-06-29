@@ -1,5 +1,4 @@
 # Development
-
 * Contributing
   * Development Process Guide
   * Contributing Style Guide
