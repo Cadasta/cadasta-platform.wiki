@@ -2,6 +2,8 @@
 
 [Additional GeoJSON Layers](https://github.com/Cadasta/cadasta-platform/wiki/Additional-GeoJSON-Layers)
 
+[Bitemporal Versioning](https://github.com/Cadasta/cadasta-platform/wiki/Bitemporal-Versioning)
+
 [Creating and handling HTTP requests](https://github.com/Cadasta/cadasta-platform/wiki/Creating-and-handling-HTTP-requests)
 
 [Custom Basemaps](https://github.com/Cadasta/cadasta-platform/wiki/Custom-Basemaps)
