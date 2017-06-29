@@ -6,7 +6,7 @@ Visit our [User Documentation](https://docs.cadasta.org/) to learn more about us
 ***
 
 **Additional technical documentation sources:**
-[Cadasta API docs](https://cadasta.github.io/api-docs
+[Cadasta API docs](https://cadasta.github.io/api-docs)
 [Cadasta Decision Records](https://github.com/Cadasta/decision-records)
 [Django Tutelary docs](http://django-tutelary.readthedocs.io/)
 [Django Skivvy docs](https://cadasta.github.io/django-skivvy)
