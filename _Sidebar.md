@@ -35,7 +35,7 @@
 * Outreachy
   * [Participate with Cadasta](https://github.com/Cadasta/cadasta-project-ideas/wiki/Outreachy)
 # Design
-* Platform Site Map
+* [Platform Site Map](https://drive.google.com/open?id=0BzpiEtMtHC3rUHlwcmRFME5ZbGs)
 * User Flows and Wireframes
   * [1.0 Dashboard](https://github.com/Cadasta/cadasta-platform/wiki/1.0-Dashboard)
   * [2.0 Projects](https://github.com/Cadasta/cadasta-platform/wiki/2.0-Projects)
@@ -45,16 +45,9 @@
 * Other
   * [Reusable Components](https://github.com/Cadasta/cadasta-platform/wiki/Reusable-Components)
   * [Design Decisions](https://github.com/Cadasta/cadasta-platform/wiki/Design-Decisions)
-# Operations
-* Ansible
-* EC2
-* LDAP
-* Miscellaneous Ops
-* VPN
 # Documentation Needs
 * Quick Start Guide
 * Glossary
-* Step by Step Instructions
 * Questionnaire Guide
 # Archive
 * For Archival or Deletion
