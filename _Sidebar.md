@@ -4,9 +4,6 @@
   * [Contributing Style Guide](https://github.com/Cadasta/cadasta-platform/wiki/Contributing-Style-Guide)
   * [Git Workflow](https://github.com/Cadasta/cadasta-platform/wiki/Git-workflow)
   * [Code Layout](https://github.com/Cadasta/cadasta-platform/wiki/Code-layout)
-  * Development Newsletter
-  * QA Day notes
-  * [The Shelf](https://github.com/Cadasta/cadasta-platform/wiki/The-Shelf)
 * Backlog
   * Backlog Spreadsheet
   * Requirements
@@ -16,18 +13,15 @@
   * Sprint Retrospectives
 * Install and Running
   * [Installation](https://github.com/Cadasta/cadasta-platform/wiki/Installation)
-  * Run for Development
+  * [Run for Development](https://github.com/Cadasta/cadasta-platform/wiki/Run-for-development)
   * [Loading Test Data](https://github.com/Cadasta/cadasta-platform/wiki/Loading-test-data)
 * Platform Architecture
   * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
   * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
   * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
   * [Permissioning Policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies)
-* Meetings
-  * April 2016 Dev Team Meeting
-  * August 2016 F2F Meeting
 * Outreachy
-  * Outreachy December 2016
+  * [Outreachy December 2016](https://github.com/Cadasta/cadasta-platform/wiki/Outreachy-December-2016)
 * Testing
   * Backend
     * [Running tests for the backend](https://github.com/Cadasta/cadasta-platform/wiki/Running-tests-for-the-back-end)
@@ -66,3 +60,8 @@
 * Questionnaire Guide
 # Archive
 * For Deletion
+  * [Development Newsletter](https://github.com/Cadasta/cadasta-platform/wiki/Development-Newsletter)
+  * [QA Day notes](https://github.com/Cadasta/cadasta-platform/wiki/QA-day-notes)
+  * [April 2016 Dev Team Meeting](https://github.com/Cadasta/cadasta-platform/wiki/April-2016-dev-team-meeting)
+  * [August 2016 F2F Meeting](https://github.com/Cadasta/cadasta-platform/wiki/August-2016-F2F-Meeting)
+  * [The Shelf](https://github.com/Cadasta/cadasta-platform/wiki/The-Shelf)
