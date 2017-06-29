@@ -18,3 +18,4 @@
   * [Sprint planning](https://github.com/Cadasta/cadasta-platform/wiki/Sprint-planning)
   * [Testing](https://github.com/Cadasta/cadasta-platform/wiki/Testing)
   * [XLSForm Parsing](https://github.com/Cadasta/cadasta-platform/wiki/XLSForm-Parsing)
+  * [Best practices for front end testing](https://github.com/Cadasta/cadasta-platform/wiki/Best-practices-for-front-end-testing)
