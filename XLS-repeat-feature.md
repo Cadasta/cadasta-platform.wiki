@@ -1,6 +1,6 @@
 # Detailed Feature Description
 
-We are seeing that there is a need to support asking the same question(s) an indeterminate number of times within a questionnaire. We can cover this giving support to `begin repeat` and `end repeat` feature in XLSForm's. 
+We are seeing that there is a need to support asking the same question(s) an indeterminate number of times within a questionnaire. We can cover this giving support to `begin repeat` and `end repeat` feature in XLSForms. 
 
 
 # User Stories
