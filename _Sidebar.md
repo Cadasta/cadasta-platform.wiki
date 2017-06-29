@@ -1,5 +1,5 @@
 # Development
-* Install and Running
+* Installing & Running
   * [Development VM Setup](https://github.com/Cadasta/cadasta-platform/blob/master/README.rst)
   * [Loading Test Data](https://github.com/Cadasta/cadasta-platform/wiki/Loading-test-data)
 * Contributing
@@ -18,8 +18,6 @@
   * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
   * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
   * [Permissioning Policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies)
-* Outreachy
-  * [Participate with Cadasta](https://github.com/Cadasta/cadasta-project-ideas/wiki/Outreachy)
 * Testing
   * Backend
     * [Running tests for the backend](https://github.com/Cadasta/cadasta-platform/wiki/Running-tests-for-the-back-end)
@@ -33,6 +31,8 @@
   * [Serializers](https://github.com/Cadasta/cadasta-platform/wiki/Serializers)
   * [Translation](https://github.com/Cadasta/cadasta-platform/wiki/Translation)
   * Deployment
+* Outreachy
+  * [Participate with Cadasta](https://github.com/Cadasta/cadasta-project-ideas/wiki/Outreachy)
 # Design
 * Platform Site Map
 * [Future Features](https://github.com/Cadasta/cadasta-platform/wiki/Future-Features)
