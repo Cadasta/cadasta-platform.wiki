@@ -72,7 +72,7 @@
   * [1.1 December 31st Release](https://github.com/Cadasta/cadasta-platform/wiki/1.1-December-31st-Release)
   * [2 June 30th Release](https://github.com/Cadasta/cadasta-platform/wiki/2-June-30th-Release)
   * [Detailed Dev Team Agenda](https://github.com/Cadasta/cadasta-platform/wiki/Detailed-Dev-Team-Agenda)
-  * []()
+  * [Functional Test Cases](https://github.com/Cadasta/cadasta-platform/wiki/Functional-Test-Cases)
   * []()
   * []()
   * []()
