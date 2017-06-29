@@ -37,6 +37,6 @@ For the initial implementation of `django-bitemporal`, there should be no need f
 # User Stories
 
 # Ancillary Information
-- [Object Lifecycle](https://devwiki.corp.cadasta.org/Object%20life%20cycles%20(Archive%20and%20Delete)) Information is relevant
+- [Object Lifecycle](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete)) Information is relevant
 
 # Wireframes
