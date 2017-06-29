@@ -18,6 +18,7 @@
   * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
   * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
   * [Permissioning Policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies)
+  * [Features](https://github.com/Cadasta/cadasta-platform/wiki/Features)
 * Testing
   * Backend
     * [Running tests for the backend](https://github.com/Cadasta/cadasta-platform/wiki/Running-tests-for-the-back-end)
