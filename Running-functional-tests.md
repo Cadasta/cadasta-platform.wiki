@@ -32,9 +32,9 @@ In that second SSH session, you can then alternate between:
 
 #### VM setup for functional testing
 
-The VM setup for functional testing has some differences and additional complexities compared to the basic development setup shown in [Run for development]().  This diagram shows what's going on:
+The VM setup for functional testing has some differences and additional complexities compared to the basic development setup.  This diagram shows what's going on:
 
-![Functional testing VM setup](functional-testing.png)
+![Functional testing VM setup](https://github.com/Cadasta/cadasta-platform/wiki/img/functional-testing.png)
 
  * The Webpack dev server and nginx run as for the normal development setup.
  * The front-end code is served live from the Webpack dev server on port 8080.  You *must* have the Webpack dev server running to be able to run the functional tests!
