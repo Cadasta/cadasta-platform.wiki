@@ -13,8 +13,8 @@
   * [Sprint Plans](https://github.com/orgs/Cadasta/projects)
   * [Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1VRI8FKrMKt5S16pyXi0NsdUDIefgeHfdOqErElXx19o)
   * [Development Process Guide](https://github.com/Cadasta/cadasta-platform/wiki/Development-process-guide)
-  * [Features](https://github.com/Cadasta/cadasta-platform/wiki/Features)
 * Platform Development
+  * [Features](https://github.com/Cadasta/cadasta-platform/wiki/Features)
   * [Releases](https://github.com/Cadasta/cadasta-platform/releases)
   * [Changelog](https://github.com/Cadasta/cadasta-platform/blob/master/CHANGELOG.md)
   * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
