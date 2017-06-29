@@ -12,8 +12,7 @@
   * Sprint Plan Calendar
   * Sprint Retrospectives
 * Install and Running
-  * [Installation](https://github.com/Cadasta/cadasta-platform/wiki/Installation)
-  * [Run for Development](https://github.com/Cadasta/cadasta-platform/wiki/Run-for-development)
+  * [Development VM Setup](https://github.com/Cadasta/cadasta-platform/blob/master/README.rst)
   * [Loading Test Data](https://github.com/Cadasta/cadasta-platform/wiki/Loading-test-data)
 * Platform Architecture
   * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
@@ -21,7 +20,7 @@
   * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
   * [Permissioning Policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies)
 * Outreachy
-  * [Outreachy December 2016](https://github.com/Cadasta/cadasta-platform/wiki/Outreachy-December-2016)
+  * [Participate with Cadasta](https://github.com/Cadasta/cadasta-project-ideas/wiki/Outreachy)
 * Testing
   * Backend
     * [Running tests for the backend](https://github.com/Cadasta/cadasta-platform/wiki/Running-tests-for-the-back-end)
@@ -65,3 +64,6 @@
   * [April 2016 Dev Team Meeting](https://github.com/Cadasta/cadasta-platform/wiki/April-2016-dev-team-meeting)
   * [August 2016 F2F Meeting](https://github.com/Cadasta/cadasta-platform/wiki/August-2016-F2F-Meeting)
   * [The Shelf](https://github.com/Cadasta/cadasta-platform/wiki/The-Shelf)
+  * [Installation](https://github.com/Cadasta/cadasta-platform/wiki/Installation)
+  * [Run for Development](https://github.com/Cadasta/cadasta-platform/wiki/Run-for-development)
+  * [Outreachy December 2016](https://github.com/Cadasta/cadasta-platform/wiki/Outreachy-December-2016)
