@@ -1,4 +1,4 @@
-# Index of Requirements & Specifications
+## Index of Requirements & Specifications
 
 https://github.com/Cadasta/cadasta-platform/wiki/Additional-GeoJSON-Layers
 
