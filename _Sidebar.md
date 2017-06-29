@@ -7,12 +7,12 @@
   * [Contributing Style Guide](https://github.com/Cadasta/cadasta-platform/wiki/Contributing-Style-Guide)
   * [Git Workflow](https://github.com/Cadasta/cadasta-platform/wiki/Git-workflow)
   * [Code Layout](https://github.com/Cadasta/cadasta-platform/wiki/Code-layout)
-  * [Development Process Guide](https://github.com/Cadasta/cadasta-platform/wiki/Development-process-guide)
 * Planning & Sprint Management
   * [Current Backlog](https://github.com/orgs/Cadasta/projects/1)
   * [Roadmap](https://github.com/orgs/Cadasta/projects/4)
   * [Sprint Plans](https://github.com/orgs/Cadasta/projects)
   * [Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1VRI8FKrMKt5S16pyXi0NsdUDIefgeHfdOqErElXx19o)
+  * [Development Process Guide](https://github.com/Cadasta/cadasta-platform/wiki/Development-process-guide)
 * Platform Architecture
   * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
   * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
@@ -66,3 +66,4 @@
   * [Installation](https://github.com/Cadasta/cadasta-platform/wiki/Installation)
   * [Run for Development](https://github.com/Cadasta/cadasta-platform/wiki/Run-for-development)
   * [Outreachy December 2016](https://github.com/Cadasta/cadasta-platform/wiki/Outreachy-December-2016)
+  * [Code Review](https://github.com/Cadasta/cadasta-platform/wiki/Code-Review)
