@@ -15,9 +15,9 @@ __You must run loadstatic before loadfixtures.__
 
 This will load in test policies, users, organizations, projects, and user roles. If you get an error message, try deleting everything and loading it back up.
 
-Open `http://localhost:8000/` in your browser, you should see the front page of the platform site. You'll need to login as a superuser (either `iross` or `oroick`) to see the test data:
+Open `http://localhost:8000/` in your browser, you should see the front page of the platform site. You'll need to login as a superuser (either `superuser1` or `superuser2`) to see the test data:
 ```
-user: iross
+user: superuser1
 password: password
 ```
 
