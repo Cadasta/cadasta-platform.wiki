@@ -4,4 +4,4 @@ If you'd like to contribute to the Cadasta Platform, start with our [Contributin
 
 [Cadasta Wiki Home](https://github.com/Cadasta/cadasta-platform/wiki/)  |  [Developer Setup Guide](https://github.com/Cadasta/cadasta-platform/blob/master/README.rst)  |  [Cadasta Gitter](https://gitter.im/Cadasta/cadasta)
 
-[Cadasta.org](http://cadasta.org/)  |  [About Us](http://cadasta.org/about-us/)  |  [YouTube](https://www.youtube.com/channel/UC_Q7Ty-YCSC4RY6g6sGQocg)  |  [Twitter](https://twitter.com/CadastaOrg)  |  [Facebook](https://www.facebook.com/CadastaOrg/)
+[Cadasta.org](http://cadasta.org/)  |  [About Cadasta](http://cadasta.org/about-us/)  |  [YouTube](https://www.youtube.com/channel/UC_Q7Ty-YCSC4RY6g6sGQocg)  |  [Twitter](https://twitter.com/CadastaOrg)  |  [Facebook](https://www.facebook.com/CadastaOrg/)
