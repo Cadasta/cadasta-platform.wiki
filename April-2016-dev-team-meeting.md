@@ -10,7 +10,7 @@
  - Map tools (map editing, clustering, polygon layer display, etc.)
 
 ### Agenda
-[Detailed Dev Team Agenda]()
+[Detailed Dev Team Agenda](https://github.com/Cadasta/cadasta-platform/wiki/Detailed-Dev-Team-Agenda)
 * Monday: everyone arrives
 * Tuesday: Workshop
 * Wednesday: Sprint Day 1
