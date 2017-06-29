@@ -33,7 +33,6 @@
   * [Forms](https://github.com/Cadasta/cadasta-platform/wiki/Forms)
   * [Serializers](https://github.com/Cadasta/cadasta-platform/wiki/Serializers)
   * [Translation](https://github.com/Cadasta/cadasta-platform/wiki/Translation)
-  * Deployment
 * Outreachy
   * [Participate with Cadasta](https://github.com/Cadasta/cadasta-project-ideas/wiki/Outreachy)
 # Design
