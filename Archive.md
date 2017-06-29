@@ -1,4 +1,4 @@
-* For Archival or Deletion
+## For Archival or Deletion
   * [Development Newsletter](https://github.com/Cadasta/cadasta-platform/wiki/Development-Newsletter)
   * [QA Day notes](https://github.com/Cadasta/cadasta-platform/wiki/QA-day-notes)
   * [April 2016 Dev Team Meeting](https://github.com/Cadasta/cadasta-platform/wiki/April-2016-dev-team-meeting)
