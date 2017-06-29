@@ -13,17 +13,17 @@ how the API works is the source code itself.
 
 ## API segments
 
- - [User authentication API]()
- - [User management API]()
- - [User roles API]()
- - [Organizations API]()
- - [Projects API]()
- - [Spatial units API]()
- - [Parties API]()
- - [Relationships API]()
- - [Questionnaires API]()
- - [Resources API]()
- - [GeoODK API]()
+ - User authentication API
+ - [User management API](https://github.com/Cadasta/cadasta-platform/wiki/User-management-API)
+ - [User roles API](https://github.com/Cadasta/cadasta-platform/wiki/User-roles-API)
+ - [Organizations API](https://github.com/Cadasta/cadasta-platform/wiki/Organizations-API)
+ - [Projects API](https://github.com/Cadasta/cadasta-platform/wiki/Projects-API)
+ - [Spatial units API](https://github.com/Cadasta/cadasta-platform/wiki/Spatial-units-API)
+ - [Parties API](https://github.com/Cadasta/cadasta-platform/wiki/Parties-API)
+ - [Relationships API](https://github.com/Cadasta/cadasta-platform/wiki/Relationships-API)
+ - [Questionnaires API](https://github.com/Cadasta/cadasta-platform/wiki/Questionnaires-API)
+ - [Resources API](https://github.com/Cadasta/cadasta-platform/wiki/Resources-API)
+ - [GeoODK API](https://github.com/Cadasta/cadasta-platform/wiki/GeoODK-Api)
 
 ## General principles
 
