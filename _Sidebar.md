@@ -51,24 +51,4 @@
 * Quick Start Guide
 * Glossary
 * Questionnaire Guide
-# Archive
-* For Archival or Deletion
-  * [Development Newsletter](https://github.com/Cadasta/cadasta-platform/wiki/Development-Newsletter)
-  * [QA Day notes](https://github.com/Cadasta/cadasta-platform/wiki/QA-day-notes)
-  * [April 2016 Dev Team Meeting](https://github.com/Cadasta/cadasta-platform/wiki/April-2016-dev-team-meeting)
-  * [August 2016 F2F Meeting](https://github.com/Cadasta/cadasta-platform/wiki/August-2016-F2F-Meeting)
-  * [The Shelf](https://github.com/Cadasta/cadasta-platform/wiki/The-Shelf)
-  * [Installation](https://github.com/Cadasta/cadasta-platform/wiki/Installation)
-  * [Run for Development](https://github.com/Cadasta/cadasta-platform/wiki/Run-for-development)
-  * [Outreachy December 2016](https://github.com/Cadasta/cadasta-platform/wiki/Outreachy-December-2016)
-  * [Code Review](https://github.com/Cadasta/cadasta-platform/wiki/Code-Review)
-  * [1.0 September 30th Release](https://github.com/Cadasta/cadasta-platform/wiki/1.0-September-30th-Release)
-  * [1.1 December 31st Release](https://github.com/Cadasta/cadasta-platform/wiki/1.1-December-31st-Release)
-  * [2 June 30th Release](https://github.com/Cadasta/cadasta-platform/wiki/2-June-30th-Release)
-  * [Detailed Dev Team Agenda](https://github.com/Cadasta/cadasta-platform/wiki/Detailed-Dev-Team-Agenda)
-  * [Functional Test Cases](https://github.com/Cadasta/cadasta-platform/wiki/Functional-Test-Cases)
-  * [GPX Import Design](https://github.com/Cadasta/cadasta-platform/wiki/GPX-Import-Design)
-  * [Future Features](https://github.com/Cadasta/cadasta-platform/wiki/Future-Features)
-  * [Sprint planning](https://github.com/Cadasta/cadasta-platform/wiki/Sprint-planning)
-  * [Testing](https://github.com/Cadasta/cadasta-platform/wiki/Testing)
-  * [XLSForm Parsing](https://github.com/Cadasta/cadasta-platform/wiki/XLSForm-Parsing)
+# [Archive](https://github.com/Cadasta/cadasta-platform/wiki/archive)
