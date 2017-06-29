@@ -14,7 +14,9 @@
   * [Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1VRI8FKrMKt5S16pyXi0NsdUDIefgeHfdOqErElXx19o)
   * [Development Process Guide](https://github.com/Cadasta/cadasta-platform/wiki/Development-process-guide)
   * [Features](https://github.com/Cadasta/cadasta-platform/wiki/Features)
-* Platform Architecture
+* Platform Development
+  * [Releases](https://github.com/Cadasta/cadasta-platform/releases)
+  * [Changelog](https://github.com/Cadasta/cadasta-platform/blob/master/CHANGELOG.md)
   * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
   * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
   * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
