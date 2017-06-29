@@ -454,4 +454,4 @@ The model entities are grouped into six Django apps.  Two apps provide generic m
 
 By organizing models that way, we ensure that dependencies are one directional only, avoiding conflicting circular dependencies.
 
-![Division into Django apps](data-model-apps.png)
+![Division Into Django Apps](https://github.com/Cadasta/cadasta-platform/wiki/img/data-model-apps.png)
