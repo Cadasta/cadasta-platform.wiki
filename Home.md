@@ -3,6 +3,7 @@
 This wiki provides technical documentation for the Cadasta Platform and guides developers through our features & processes. If you'd like to contribute to the Cadasta Platform, start with our [Contributing Guidelines](https://github.com/Cadasta/cadasta-platform/blob/master/.github/CONTRIBUTING.md).
 
 Visit our [User Documentation](https://docs.cadasta.org/) to learn more about using the Cadasta Platform.
+
 ***
 
 **Additional technical documentation sources:**
@@ -10,6 +11,6 @@ Visit our [User Documentation](https://docs.cadasta.org/) to learn more about us
 * [Cadasta Decision Records](https://github.com/Cadasta/decision-records)
 * [Django Tutelary docs](http://django-tutelary.readthedocs.io/)
 * [Django Skivvy docs](https://cadasta.github.io/django-skivvy)
-* [Cadasta Project Ideas](https://github.com/Cadasta/cadasta-project-ideas)
+* [Cadasta Project Ideas](https://github.com/Cadasta/cadasta-project-ideas/wiki)
 
 
