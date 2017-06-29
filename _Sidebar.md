@@ -4,13 +4,11 @@
   * [Contributing Style Guide](https://github.com/Cadasta/cadasta-platform/wiki/Contributing-Style-Guide)
   * [Git Workflow](https://github.com/Cadasta/cadasta-platform/wiki/Git-workflow)
   * [Code Layout](https://github.com/Cadasta/cadasta-platform/wiki/Code-layout)
-* Backlog
-  * Backlog Spreadsheet
-  * Requirements
-* Sprint Management
-  * Sprint Plan Spreadsheet
-  * Sprint Plan Calendar
-  * Sprint Retrospectives
+* Planning & Sprint Management
+  * [Current Backlog](https://github.com/orgs/Cadasta/projects/1)
+  * [Roadmap](https://github.com/orgs/Cadasta/projects/4)
+  * [Sprint Plans](https://github.com/orgs/Cadasta/projects)
+  * [Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1VRI8FKrMKt5S16pyXi0NsdUDIefgeHfdOqErElXx19o)
 * Install and Running
   * [Development VM Setup](https://github.com/Cadasta/cadasta-platform/blob/master/README.rst)
   * [Loading Test Data](https://github.com/Cadasta/cadasta-platform/wiki/Loading-test-data)
