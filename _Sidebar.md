@@ -7,7 +7,7 @@
   * [Contributing Style Guide](https://github.com/Cadasta/cadasta-platform/wiki/Contributing-Style-Guide)
   * [Git Workflow](https://github.com/Cadasta/cadasta-platform/wiki/Git-Workflow)
   * [Code Layout](https://github.com/Cadasta/cadasta-platform/wiki/Code-layout)
-* Planning & Sprint Management
+* Planning & Sprints
   * [Current Backlog](https://github.com/orgs/Cadasta/projects/1)
   * [Roadmap](https://github.com/orgs/Cadasta/projects/4)
   * [Sprint Plans](https://github.com/orgs/Cadasta/projects)
