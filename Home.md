@@ -1,4 +1,5 @@
-**Welcome to the [Cadasta Platform](http://cadasta.org/platform/)** -- a secure, hosted suite of mobile and web based tools designed to help partners collect, analyze, store, and share data on land and resource rights.
+## Welcome to the [Cadasta Platform](http://cadasta.org/platform/) ![Cadasta](https://github.com/Cadasta/cadasta-platform/wiki/img/cadasta-logo.png) 
+...a secure, hosted suite of mobile and web based tools designed to help partners collect, analyze, store, and share data on land and resource rights.
 
 This wiki provides technical documentation for the Cadasta Platform and guides developers through our features & processes. If you'd like to contribute to the Cadasta Platform, start with our [Contributing Guidelines](https://github.com/Cadasta/cadasta-platform/blob/master/.github/CONTRIBUTING.md).
 
