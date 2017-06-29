@@ -47,7 +47,7 @@ shp is an old format with limitations on field length for the bulk download all 
 If it is easy to add other file types there is no reason not to do that for this release. E.g. Spatialite 
 
 # Wireframes
-A download button is displayed in all list views of 2.2 Map.  Details about the wireframe are available under [2.2.1.5 Download Data Modal](https://devwiki.corp.cadasta.org/2.2%20Project%20Map).
+A download button is displayed in all list views of 2.2 Map.  Details about the wireframe are available under [2.2.1.5 Download Data Modal](https://github.com/Cadasta/cadasta-platform/wiki/2.2-Project-Map#2215-download-project-data-modal).
 
 * [2.0 Projects - User Flow](https://drive.google.com/open?id=0BzpiEtMtHC3rUGtBUURXbC1SZ2M)
 * [2.0 Projects - Wireframes](https://drive.google.com/open?id=0BzpiEtMtHC3rWU5tQzZTeUFfTG8)
