@@ -1,12 +1,12 @@
 # Development
 * Contributing
-  * Development Process Guide
-  * Contributing Style Guide
-  * Git Workflow
-  * Code Layout
+  * [Development Process Guide](https://github.com/Cadasta/cadasta-platform/wiki/Development-process-guide)
+  * [Contributing Style Guide](https://github.com/Cadasta/cadasta-platform/wiki/Contributing-Style-Guide)
+  * [Git Workflow](https://github.com/Cadasta/cadasta-platform/wiki/Git-workflow)
+  * [Code Layout](https://github.com/Cadasta/cadasta-platform/wiki/Code-layout)
   * Development Newsletter
   * QA Day notes
-  * The Shelf
+  * [The Shelf](https://github.com/Cadasta/cadasta-platform/wiki/The-Shelf)
 * Backlog
   * Backlog Spreadsheet
   * Requirements
@@ -15,14 +15,14 @@
   * Sprint Plan Calendar
   * Sprint Retrospectives
 * Install and Running
-  * Installation
+  * [Installation](https://github.com/Cadasta/cadasta-platform/wiki/Installation)
   * Run for Development
-  * Loading Test Data
+  * [Loading Test Data](https://github.com/Cadasta/cadasta-platform/wiki/Loading-test-data)
 * Platform Architecture
-  * Platform Data Model
-  * Object Life Cycles (Archive and Delete)
-  * API Design
-  * Permissioning Policies
+  * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
+  * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
+  * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
+  * [Permissioning Policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies)
 * Meetings
   * April 2016 Dev Team Meeting
   * August 2016 F2F Meeting
@@ -30,29 +30,29 @@
   * Outreachy December 2016
 * Testing
   * Backend
-    * Running tests for the backend
-    * Best practices for backend testing
+    * [Running tests for the backend](https://github.com/Cadasta/cadasta-platform/wiki/Running-tests-for-the-back-end)
+    * [Best practices for backend testing](https://github.com/Cadasta/cadasta-platform/wiki/Best-practices-for-back-end-testing)
   * Functional testing
-    * Running functional tests
-    * Writing functional tests
-    * API functional testing
+    * [Running functional tests](https://github.com/Cadasta/cadasta-platform/wiki/Running-functional-tests)
+    * [Writing functional tests](https://github.com/Cadasta/cadasta-platform/wiki/Writing-functional-tests)
+    * [API functional testing](https://github.com/Cadasta/cadasta-platform/wiki/API-functional-testing)
 * Utilities
-  * Forms
-  * Serializers
-  * Translation
+  * [Forms](https://github.com/Cadasta/cadasta-platform/wiki/Forms)
+  * [Serializers](https://github.com/Cadasta/cadasta-platform/wiki/Serializers)
+  * [Translation](https://github.com/Cadasta/cadasta-platform/wiki/Translation)
   * Deployment
 # Design
 * Platform Site Map
-* Future Features
+* [Future Features](https://github.com/Cadasta/cadasta-platform/wiki/Future-Features)
 * User Flows and Wireframes
-  * 1.0 Dashboard
-  * 2.0 Projects
-  * 3.0 Organizations
-  * 4.0 Users
-  * 5.0 Questionnaires
+  * [1.0 Dashboard](https://github.com/Cadasta/cadasta-platform/wiki/1.0-Dashboard)
+  * [2.0 Projects](https://github.com/Cadasta/cadasta-platform/wiki/2.0-Projects)
+  * [3.0 Organizations](https://github.com/Cadasta/cadasta-platform/wiki/3.0-Organizations)
+  * [4.0 Users](https://github.com/Cadasta/cadasta-platform/wiki/4.0-Users)
+  * [5.0 Questionnaires](https://github.com/Cadasta/cadasta-platform/wiki/5.0-Questionnaires)
 * Other
-  * Reusable Components
-  * Design Decisions
+  * [Reusable Components](https://github.com/Cadasta/cadasta-platform/wiki/Reusable-Components)
+  * [Design Decisions](https://github.com/Cadasta/cadasta-platform/wiki/Design-decisions)
 # Operations
 * Ansible
 * EC2
