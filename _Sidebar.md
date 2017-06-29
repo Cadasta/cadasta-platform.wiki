@@ -44,7 +44,7 @@
   * [5.0 Questionnaires](https://github.com/Cadasta/cadasta-platform/wiki/5.0-Questionnaires)
 * Other
   * [Reusable Components](https://github.com/Cadasta/cadasta-platform/wiki/Reusable-Components)
-  * [Design Decisions](https://github.com/Cadasta/cadasta-platform/wiki/Design-decisions)
+  * [Design Decisions](https://github.com/Cadasta/cadasta-platform/wiki/Design-Decisions)
 # Operations
 * Ansible
 * EC2
@@ -70,8 +70,8 @@
   * [1.0 September 30th Release](https://github.com/Cadasta/cadasta-platform/wiki/1.0-September-30th-Release)
   * [1.1 December 31st Release](https://github.com/Cadasta/cadasta-platform/wiki/1.1-December-31st-Release)
   * [2 June 30th Release](https://github.com/Cadasta/cadasta-platform/wiki/2-June-30th-Release)
-  * []()
   * [Detailed Dev Team Agenda](https://github.com/Cadasta/cadasta-platform/wiki/Detailed-Dev-Team-Agenda)
+  * []()
   * []()
   * []()
   * []()
