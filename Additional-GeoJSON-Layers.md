@@ -2,7 +2,7 @@ Ability to have additional GeoJSON layers by projects.
 
 # Detailed Feature Description
 
-By default Cadasta provides users with OpenStreetMap and Digital Globe imagery as default basemaps, and in addition we will provide the capability of adding [additional custom basemaps](https://devwiki.corp.cadasta.org/Custom%20Basemaps). But on top of that, it will be useful for the users to add additional GeoJSON layers to show specific information related to the project extent (for instance resource related information like schools, water sources, etc). 
+By default Cadasta provides users with OpenStreetMap and Digital Globe imagery as default basemaps, and in addition we will provide the capability of adding [additional custom basemaps](https://github.com/Cadasta/cadasta-platform/wiki/Custom-Basemaps). But on top of that, it will be useful for the users to add additional GeoJSON layers to show specific information related to the project extent (for instance resource related information like schools, water sources, etc). 
 
 # User Stories
 
