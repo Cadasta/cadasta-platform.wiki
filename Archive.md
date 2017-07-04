@@ -19,3 +19,4 @@
   * [Testing](https://github.com/Cadasta/cadasta-platform/wiki/Testing)
   * [XLSForm Parsing](https://github.com/Cadasta/cadasta-platform/wiki/XLSForm-Parsing)
   * [Best practices for front end testing](https://github.com/Cadasta/cadasta-platform/wiki/Best-practices-for-front-end-testing)
+  * [Semi-Custom Reporting](https://github.com/Cadasta/cadasta-platform/wiki/Semi-Custom-Reporting)
