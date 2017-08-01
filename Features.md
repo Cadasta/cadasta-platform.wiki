@@ -5,7 +5,7 @@
 [Custom Basemaps](https://github.com/Cadasta/cadasta-platform/wiki/Custom-Basemaps)  
 [Custom Entity Types](https://github.com/Cadasta/cadasta-platform/wiki/Custom-Entity-Types)
 
-[Data Download](https://github.com/Cadasta/cadasta-platform/wiki/Data-Download)
+[Data Download](https://github.com/Cadasta/cadasta-platform/wiki/Data-Download)  
 [Data Import](https://github.com/Cadasta/cadasta-platform/wiki/Data-Import)
 
 [GeoODK OfflineLayers](https://github.com/Cadasta/cadasta-platform/wiki/GeoODK-OfflineLayers)  
