@@ -51,4 +51,3 @@
 * Quick Start Guide
 * Glossary
 * Questionnaire Guide
-* [Archive](https://github.com/Cadasta/cadasta-platform/wiki/archive)
