@@ -2,6 +2,7 @@
 * Installing & Running
   * [Development VM Setup](https://github.com/Cadasta/cadasta-platform/blob/master/README.rst)
   * [Loading Test Data](https://github.com/Cadasta/cadasta-platform/wiki/Loading-test-data)
+  * [Refreshing the database](https://github.com/Cadasta/cadasta-platform/wiki/Refreshing-the-database)
 * Contributing
   * [Contributing to Cadasta Platform](https://github.com/Cadasta/cadasta-platform/blob/master/.github/CONTRIBUTING.md)
   * [Contributing Style Guide](https://github.com/Cadasta/cadasta-platform/wiki/Contributing-Style-Guide)
