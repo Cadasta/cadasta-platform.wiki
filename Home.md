@@ -13,5 +13,6 @@ Visit our [User Documentation](https://docs.cadasta.org/) to learn more about us
 * [Django Tutelary docs](http://django-tutelary.readthedocs.io/)
 * [Django Skivvy docs](https://cadasta.github.io/django-skivvy)
 * [Cadasta Project Ideas](https://github.com/Cadasta/cadasta-project-ideas/wiki)
-
-
+* [Cadasta WorkerToolbox](https://github.com/Cadasta/cadasta-workertoolbox)
+* [DRF Temporary Scoped Token](https://github.com/Cadasta/drf-tmp-scoped-token)
+* [ZipStream](https://github.com/Cadasta/zipstream)

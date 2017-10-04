@@ -22,6 +22,7 @@
   * [Platform Data Model](https://github.com/Cadasta/cadasta-platform/wiki/Platform-data-model)
   * [Object Life Cycles (Archive and Delete)](https://github.com/Cadasta/cadasta-platform/wiki/Object-life-cycles-(Archive-and-Delete))
   * [API Design](https://github.com/Cadasta/cadasta-platform/wiki/API-design)
+  * [Asynchronous Backend Design](https://github.com/Cadasta/cadasta-platform/wiki/Async-Backend)
   * [Permissioning Policies](https://github.com/Cadasta/cadasta-platform/wiki/Permissioning-policies)
   * [SMap Architecture](https://github.com/Cadasta/cadasta-platform/wiki/SMap-Architecture)
 * Testing
