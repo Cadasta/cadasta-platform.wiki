@@ -88,7 +88,8 @@ The Cadasta Platform will use the Task Result values from a set of tasks for a n
 ```
 
 This would be used to generate a link on our frontend such as: 
-````
+
+```html
 <a href="https://raw.githubusercontent.com/wiki/Cadasta/cadasta-platform/img/async-backend-task-flow-chart.png">Asynchronous Architecture</a>
 ```
 
