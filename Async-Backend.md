@@ -1,8 +1,10 @@
-The Cadasta asynchronous system is written to provide the means to easily schedule long-running data operations to take place outside of the standard request-response lifecycle of a webserver.
+The Cadasta asynchronous system is written to provide the means to easily schedule long-running data operations to take place outside of the standard request-response lifecycle of a webserver. The intention is for this system to provide the framework for Cadasta to easily develop asynchronous [microservices](https://martinfowler.com/articles/microservices.html).
 
 This system is built with:
   * [Celery](https://celeryproject.org) to manage task scheduling and execution
   * [Amazon Simple Queue Service (SQS)](https://aws.amazon.com/sqs/) to act as a message broker
+
+
 
 ## Architecture
 
