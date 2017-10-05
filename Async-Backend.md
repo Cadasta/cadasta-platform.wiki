@@ -5,7 +5,6 @@ This system is built with:
   * [Amazon Simple Queue Service (SQS)](https://aws.amazon.com/sqs/) to act as a message broker
 
 
-
 ## Architecture
 
 The Cadasta asynchronous system is designed so that both the scheduled tasks and the task results can be tracked by the central [Cadasta Platform](https://github.com/Cadasta/cadasta-platform).
@@ -81,12 +80,14 @@ The Cadasta Platform will use the Task Result values from a set of tasks for a n
 {
     'links': [
         {
-            'text': "Optional link text",  
-            'url': "http://path/to/resource"
+            'text': "Asynchronous Architecture", # An optional string used for link
+            'url': "https://raw.githubusercontent.com/wiki/Cadasta/cadasta-platform/img/async-backend-task-flow-chart.png"
         }
     ]
 }
 ```
+
+This would be used to generate a link on our frontend such as: [Asynchronous Architecture](https://raw.githubusercontent.com/wiki/Cadasta/cadasta-platform/img/async-backend-task-flow-chart.png)
 
 The goal is for the result object format to expand to suit our needs in the future (for example, adding a `'msg'` result detail seems likely for passing back human-readable text to pass to users). To assist in creating and structuring the result objects, it may make sense to add tooling (perhaps using a schema library like [schema](https://github.com/keleshev/schema) or [jsonschema](https://github.com/Julian/jsonschema)) into the WorkerToolbox at some point.
 
