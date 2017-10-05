@@ -87,7 +87,10 @@ The Cadasta Platform will use the Task Result values from a set of tasks for a n
 }
 ```
 
-This would be used to generate a link on our frontend such as: `<a href="https://raw.githubusercontent.com/wiki/Cadasta/cadasta-platform/img/async-backend-task-flow-chart.png">Asynchronous Architecture</a>`
+This would be used to generate a link on our frontend such as: 
+````
+<a href="https://raw.githubusercontent.com/wiki/Cadasta/cadasta-platform/img/async-backend-task-flow-chart.png">Asynchronous Architecture</a>
+```
 
 The goal is for the result object format to expand to suit our needs in the future (for example, adding a `'msg'` result detail seems likely for passing back human-readable text to pass to users). To assist in creating and structuring the result objects, it may make sense to add tooling (perhaps using a schema library like [schema](https://github.com/keleshev/schema) or [jsonschema](https://github.com/Julian/jsonschema)) into the WorkerToolbox at some point.
 
