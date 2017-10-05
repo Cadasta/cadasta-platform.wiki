@@ -66,6 +66,14 @@ Make interpolated strings readable:
 
 Never use string concatenation—it makes internationalisation impossible.
 
+#### Opening files
+
+Always open files using a context manager. That way the file is always closed when the block finishes, even if an exception is raised at some point. 
+
+```python
+with open('some/path') as open_file:
+    file_content = open_file.read()
+```
 ### Documentation and Comments
 
 #### Functions and Methods
