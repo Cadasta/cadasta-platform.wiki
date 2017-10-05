@@ -71,8 +71,24 @@ def square(*values):
 
 _NOTE: Be aware that this is a convention only within the Cadasta codebase. This will not be documented within the official Celery documentation._
 
-_NOTE: Being that the Cadasta Platform does not know if a task will have subtasks, it should not set the `is_result`. However, it is the role of the Task Producer to set `is_result`, which does not fit in well with the previous statement. The solution to this dilemma is not currently defined. The database ResultBackend does not support sending arbitrary data (unless it's embedded in the [defined columns](https://github.com/celery/celery/blob/70d3e9692bdd812a8aaf778dea76644b23a77fd4/celery/backends/database/models.py#L21-L28)). We could assume that if a task has no sub-tasks, the `overall_results` property should return just that tasks results. Another possibility is to have the task send a message to the Platform Queue that will update the Task Table with `is_result=True` for that task. A third option would be to keep the `is_result` data in the WorkerToolbox._
+_NOTE: Being that the Cadasta Platform does not know if a task will have subtasks, it should not set the `is_result`. However, it is the role of the Task Producer to set `is_result`, which does not fit in well with the previous statement. These two at-odd principles mean that a task without subtasks can never have `is_result` set. The solution to this dilemma is not currently defined. The database ResultBackend does not support sending arbitrary data (unless it's embedded in the [defined columns](https://github.com/celery/celery/blob/70d3e9692bdd812a8aaf778dea76644b23a77fd4/celery/backends/database/models.py#L21-L28)). We could assume that if a task has no sub-tasks, the `overall_results` property should return just that tasks results. Another possibility is to have the task send a message to the Platform Queue that will update the Task Table with `is_result=True` for that task. A third option would be to keep the `is_result` data in the WorkerToolbox._
 
+### Formatting Task Results
+
+The Cadasta Platform will use the Task Result values from a set of tasks for a number of purposes. For example, Cadasta's project export tasks return URLs to files on S3 to deliver to end users for download. It is recommended that Cadasta adopt an agreed upon format for Task Results, allowing for the results from any service to be parsed the same way.  Currently, the format is designed as a JSON object intended to hold different output types. Currently, the only type used is `'links'`, which is intended to be one or many URLs to resources:
+
+```py
+{
+    'links': [
+        {
+            'text': "Optional link text",  
+            'url': "http://path/to/resource"
+        }
+    ]
+}
+```
+
+The goal is for the result object format to expand to suit our needs in the future (for example, adding a `'msg'` result detail seems likely for passing back human-readable text to pass to users). To assist in creating and structuring the result objects, it may make sense to add tooling (perhaps using a schema library like [schema](https://github.com/keleshev/schema) or [jsonschema](https://github.com/Julian/jsonschema)) into the WorkerToolbox at some point.
 
 ### Performance
 
