@@ -30,6 +30,7 @@
     * [Running tests for the backend](https://github.com/Cadasta/cadasta-platform/wiki/Running-tests-for-the-back-end)
     * [Best practices for backend testing](https://github.com/Cadasta/cadasta-platform/wiki/Best-practices-for-back-end-testing)
   * Functional testing
+    * [Functional test architecture](https://github.com/Cadasta/cadasta-platform/wiki/Functional-test-architecture)
     * [Running functional tests](https://github.com/Cadasta/cadasta-platform/wiki/Running-functional-tests)
     * [Writing functional tests](https://github.com/Cadasta/cadasta-platform/wiki/Writing-functional-tests)
     * [API functional testing](https://github.com/Cadasta/cadasta-platform/wiki/API-functional-testing)
