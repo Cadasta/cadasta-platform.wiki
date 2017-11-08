@@ -68,6 +68,12 @@ $ ./manage.py loadfunctestfixtures
 This is a pretty standard step:
 ```
 $ cd /vagrant/cadasta/
+$ ./runserver &
+```
+
+The `&` character means that the server will be run in the background and any messages will be shown on the current shell session. If you prefer to have this on a different shell session, just SSH into the VM again to create a second session and then start the server in the foreground (without the `&` character):
+```
+$ cd /vagrant/cadasta/
 $ ./runserver
 ```
 
