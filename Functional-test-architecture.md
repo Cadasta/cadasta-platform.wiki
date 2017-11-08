@@ -26,7 +26,7 @@ _See the [BrowserStack documentation on BrowserStack Local](https://www.browsers
 
 ## Live server testing
 
-In the future, it is possible to perform functional testing directly on the platform server running in a test production environment such as the staging server. The diagram below shows how this can be configured. The only major change is that instead of specifying the server URL as **localhost** or **0.0.0.0**, we specify the public-facing URL of the server (such as **staging.cadasta.org**) when executing the functional test.
+In the future, it is possible to perform functional testing directly on the platform server running in a test production environment such as the staging server. The diagram below shows how this can be configured. The only major change is that instead of specifying the server URL as **localhost:8000** or **0.0.0.0:8000**, we specify the public-facing URL of the server (such as **staging.cadasta.org**) when executing the functional test.
 
 ![General live functional test architecture](https://github.com/Cadasta/cadasta-platform/wiki/img/functional-test-architecture-live-general.png)
 
