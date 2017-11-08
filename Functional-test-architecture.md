@@ -14,11 +14,11 @@ For local testing on the development VM, the architecture generally follows the 
 
 ## Travis CI builds
 
-For functional test builds using Travis CI, there are two options: local testing or using BrowserStack. The first option is just like local testing on the development VM as shown below. Again, we can have the choice of using either Chromium or Firefox as the browser with their corresponding WebDrivers.
+For functional test builds using [Travis CI](https://travis-ci.org/), there are two options: local testing or using BrowserStack. The first option is just like local testing on the development VM as shown below. Again, we can have the choice of using either Chromium or Firefox as the browser with their corresponding WebDrivers.
 
 ![General Travis functional test architecture](https://github.com/Cadasta/cadasta-platform/wiki/img/functional-test-architecture-travis-general.png)
 
-The second option allows us to use many different browsers on many different operating systems via BrowserStack, with which Cadasta has a subscription account. In this setup, the platform web server is running inside a Travis VM. Because this server is not public, in order to allow browsers on BrowserStack to access server, we make use of the BrowserStack Local proxy, which Travis already provides as an option.
+The second option allows us to use many different browsers on many different operating systems via [BrowserStack](https://www.browserstack.com/), with which Cadasta has a subscription account. In this setup, the platform web server is running inside a Travis VM. Because this server is not public, in order to allow browsers on BrowserStack to access the server, we make use of the BrowserStack Local proxy, which Travis already provides as an option.
 
 ![Travis–BrowserStack functional test architecture](https://github.com/Cadasta/cadasta-platform/wiki/img/functional-test-architecture-travis-browserstack.png)
 
