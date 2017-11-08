@@ -1,49 +1,97 @@
-#### What is functional testing?
+_Please refer to the [functional test architecture page](https://github.com/Cadasta/cadasta-platform/wiki/Functional-test-architecture) to get an overview of the functional test suite architecture. The rest of this page assumes an understanding of the architecture._
 
-**This is obsolete.  I'll fix it in a day or two.**
+The **Cadasta Functional Test Suite** can currently be run locally in the development VM against the local Django web server, or as an automated test build on [Travis CI](https://travis-ci.org/). The rest of this page explains how to set up the development VM so you can run all or some of the functional tests based on the selected Git branches of the **cadasta-platform** and **cadasta-test** repositories.
 
-The back-end and front-end tests test individual components of the Cadasta platform, ensuring that they work in isolation.  Functional testing is intended to test how all of these components work together, simulating a user's interactions with the platform from the browser through the front-end Javascript code right to the back-end and to a live test database.
+## Setting up
 
-We use [Selenium](http://docs.seleniumhq.org/) and [PhantomJS](http://phantomjs.org/) for functional testing.  Selenium is a framework that allows a program to drive a web browser: to click on links, to determine what elements appear on web pages, to wait for new pages to load, and so on.  PhantomJS is a "headless" browser that runs without displaying web pages to a screen, but is otherwise identical in function to a "normal" browser like Firefox or Chrome.  Together, these two utilities allow us to run scripted tests against the platform to determine whether the site behaves as expected from a user's perspective.
+Before running the functional tests, the following are required:
+- [Xvfb](https://www.x.org/archive/X11R7.6/doc/man/man1/Xvfb.1.xhtml) (X virtual frame buffer), a web browser, and the browser's corresponding Selenium WebDriver are installed
+- The VM is pointing to the desired branches/commits/tags of the **cadasta-platform** and **cadasta-test** repositories
+- The Django database is loaded with the functional test fixtures
+- The Django web server is running
 
-#### Workflow for using functional tests
+### Setting up Xvfb, browser, and WebDriver
+This should already be set-up when the development VM is provisioned. The [relevant Ansible playbook](https://github.com/Cadasta/cadasta-platform/blob/master/provision/roles/testing/tasks/main.yml) should already take care of this for you.
 
-1. Open two windows with SSH sessions in the development VM.
-2. Do `npm start` in the `app` directory in one SSH session to start the Webpack dev server.
-3. In the other SSH session, activate the Python virtual environment (`/opt/cadasta/env`) and go to the `/vagrant/functional_tests` directory.
+However, there may be times that the Ubuntu repositories still do not have the latest packages or you may need to install a specific version of a browser or WebDriver. Consult Google for information on how to do this. You can find the GeckoDriver releases [here](https://github.com/mozilla/geckodriver/releases) and the ChromeDriver releases [here](https://sites.google.com/a/chromium.org/chromedriver/downloads).
 
-In that second SSH session, you can then alternate between:
+### Setting up the Git repository branches
+In the VM, you can switch to the desired **cadasta-platform** branch by using `git checkout` on your host machine.
 
- * Running the API server:
+For the **cadasta-test** repository, you need to temporarily update the repository's line in the [requirements/dev.txt](https://github.com/Cadasta/cadasta-platform/blob/master/requirements/dev.txt) file. After the `@` symbol, you can specify either the branch name, commit hash, or tag. Examples:
 
-   ```
-   ../cadasta/manage.py runserver
-   ```
-
-   which will allow you to connect to the front-end in your browser at `http://localhost:8080` to explore the application manually, and
-
- * The functional tests, which exercise both the front- and back-end code programmatically.  For example, to run just the `accounts/test_login.py` functional tests, do:
+ * Point to the `master` branch of the repository:
 
    ```
-   ./run.py accounts/test_login.py
+   git+https://github.com/Cadasta/cadasta-test.git@master
    ```
 
-(Don't try to run functional tests at the same time as the API server: they use the same port to make all the nginx plumbing work right, so you'll get a conflict.)
+ * Point to a specific commit of the repository:
 
-#### VM setup for functional testing
+   ```
+   git+https://github.com/Cadasta/cadasta-test.git@319e7bd1497bbde920678106dd92d22fedba8743
+   ```
 
-The VM setup for functional testing has some differences and additional complexities compared to the basic development setup.  This diagram shows what's going on:
+ * Point to the `v0.2.7` tag of the repository:
 
-![Functional testing VM setup](https://github.com/Cadasta/cadasta-platform/wiki/img/functional-testing.png)
+   ```
+   git+https://github.com/Cadasta/cadasta-test.git@v0.2.7
+   ```
 
- * The Webpack dev server and nginx run as for the normal development setup.
- * The front-end code is served live from the Webpack dev server on port 8080.  You *must* have the Webpack dev server running to be able to run the functional tests!
- * The development Postgres instance is still there, but is not used for functional testing.
- * The normal Django app is absent: DO NOT try to run the functional tests while the Django API server is running!
- * The functional test script run tests using Django's `LiveServerTestCase` class.  This sets up a separate test database instance, runs the Django app server on port 8000 (just like the normal development server) and uses the PhantomJS headless browser to emulate a user's interaction with the platform.
- * The PhantomJS instance accesses the client code by connecting to port 8080 in the VM, which is a connection direct to the Webpack dev server.
- * The client code running inside the PhantomJS instance accesses the API server via port 5000 in the VM, which is reverse proxied to port 8000, which is the port used by the test server run by `LiveServerTestCase`.
+After modifying the requirements file to point to the desired branch/commit/tag of the **cadasta-test** repository, please update the packages as follows:
+```
+$ cd /vagrant
+$ pip install -r requirements/dev.txt
+```
 
-This may seem a little complicated, but it's the best way to get the functional test setup close to a "real" deployment setup.
+**Note:** If the [Python package version](https://github.com/Cadasta/cadasta-test/blob/master/cadasta/test/__init__.py) indicated in the desired branch/commit/tag is the same as before, the step above may not work correctly as pip will think that the package is already installed. In that case, uninstall the package first (shown below) before running the commands above:
+```
+$ pip uninstall cadasta-test
+```
 
-**Travis** Functional tests don't yet work on Travis.  We'll get them working there as well at some point.
+### Loading the functional test fixtures
+There is no need to wipe the database first as the fixtures are designed to avoid collisions with any existing data. (But it won't hurt to reset the database, if you don't need any existing data.)
+
+(Optional) To reset the database:
+```
+$ cd /vagrant/cadasta
+$ ./manage.py resetdatabase
+```
+
+To load the fixtures:
+```
+$ cd /vagrant/cadasta/
+$ ./manage.py loadfunctestfixtures
+```
+
+### Starting the Django web server
+This is a pretty standard step:
+```
+$ cd /vagrant/cadasta/
+$ ./runserver
+```
+
+## Running functional tests
+From the `/vagrant/` directory, you can now run functional tests.
+
+To run all the tests:
+```
+$ ./runtests.py --functional
+```
+
+To run tests with a method name that matches a string pattern (this is based on standard Pytest functionality):
+```
+$ ./runtests.py --functional -k <pattern>
+```
+
+To run tests with a particular Pytest marker:
+```
+$ ./runtests.py --functional -m <marker>
+```
+
+To run tests _without_ a particular Pytest marker:
+```
+$ ./runtests.py --functional -m 'not <marker>'
+```
+
+You can actually use many (not all) Pytest command arguments after the `--functional` argument as all subsequent arguments are passed directly to Pytest. See the [Pytest usage documentation](https://docs.pytest.org/en/latest/usage.html) for more information.
