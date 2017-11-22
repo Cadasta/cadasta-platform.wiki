@@ -101,3 +101,10 @@ $ ./runtests.py --functional -m 'not <marker>'
 ```
 
 You can actually use many (not all) Pytest command arguments after the `--functional` argument as all subsequent arguments are passed directly to Pytest. See the [Pytest usage documentation](https://docs.pytest.org/en/latest/usage.html) for more information.
+
+### Running tests with a particular browser 
+Running tests with a particular browser is controlled by the `CADASTA_TEST_WEBDRIVER` environment variable.
+
+To use Chromium with the ChromeDriver, which is the default configuration, either leave the `CADASTA_TEST_WEBDRIVER` unset, or set it to `Chrome` (case sensitive, also not `Chromium`).
+
+To use Firefox with the GeckoDriver, set `CADASTA_TEST_WEBDRIVER` to `Firefox` (case sensitive).
