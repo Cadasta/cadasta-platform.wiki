@@ -60,20 +60,20 @@ $ ./manage.py resetdatabase
 
 To load the fixtures:
 ```
-$ cd /vagrant/cadasta/
+$ cd /opt/cadasta/cadasta-platform/
 $ ./manage.py loadfunctestfixtures
 ```
 
 ### Starting the Django web server
 This is a pretty standard step:
 ```
-$ cd /vagrant/cadasta/
+$ cd /opt/cadasta/cadasta-platform/
 $ ./runserver &
 ```
 
 The `&` character means that the server will be run in the background and any messages will be shown on the current shell session. If you prefer to have this on a different shell session, just SSH into the VM again to create a second session and then start the server in the foreground (without the `&` character):
 ```
-$ cd /vagrant/cadasta/
+$ cd /opt/cadasta/cadasta-platform/
 $ ./runserver
 ```
 
