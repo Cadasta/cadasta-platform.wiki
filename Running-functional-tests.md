@@ -40,7 +40,7 @@ For the **cadasta-test** repository, you need to temporarily update the reposito
 
 After modifying the requirements file to point to the desired branch/commit/tag of the **cadasta-test** repository, please update the packages as follows:
 ```
-$ cd /vagrant
+$ cd /opt/cadasta/cadasta-platform
 $ pip install -r requirements/dev.txt
 ```
 
@@ -54,13 +54,13 @@ There is no need to wipe the database first as the fixtures are designed to avoi
 
 (Optional) To reset the database:
 ```
-$ cd /vagrant/cadasta
+$ cd /opt/cadasta/cadasta-platform/cadasta
 $ ./manage.py resetdatabase
 ```
 
 To load the fixtures:
 ```
-$ cd /opt/cadasta/cadasta-platform/
+$ cd /opt/cadasta/cadasta-platform/cadasta
 $ ./manage.py loadfunctestfixtures
 ```
 
@@ -78,7 +78,7 @@ $ ./runserver
 ```
 
 ## Running functional tests
-From the `/vagrant/` directory, you can now run functional tests.
+From the `/opt/cadasta/cadasta-platform` directory, you can now run functional tests.
 
 To run all the tests:
 ```
