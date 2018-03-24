@@ -108,3 +108,52 @@ Running tests with a particular browser is controlled by the `CADASTA_TEST_WEBDR
 To use Chromium with the ChromeDriver, which is the default configuration, either leave the `CADASTA_TEST_WEBDRIVER` unset, or set it to `Chrome` (case sensitive, also not `Chromium`).
 
 To use Firefox with the GeckoDriver, set `CADASTA_TEST_WEBDRIVER` to `Firefox` (case sensitive).
+
+## Running functional tests (alternative method)
+The cadasta-test repository provides a local `runtests.py` script that provides greater control over which tests can be run. This script is located at `/opt/cadasta/env/lib/python3.5/site-packages/cadasta/test/`.
+
+The problem with the `runtests.py` script in the cadasta-platform repository is that you cannot make full use of Pytest's mechanism of [selecting tests](https://docs.pytest.org/en/latest/usage.html#specifying-tests-selecting-tests) by drilling down into directories, modules, and test methods because the script is not in the directory tree of the functional tests; you can only use the `-k` or the `-m` mechanisms.
+
+The usage notes of the local `runtests.py` script is as follows:
+```
+$ ./runtests.py -h
+usage: runtests.py [-h] [--host HOST]
+                   [-w {Chrome,Firefox,BrowserStack-Chrome}]
+                   [pyargs [pyargs ...]]
+
+Runs the Cadasta platform functional test suite.
+
+positional arguments:
+  pyargs                optional arguments to be passed to pytest
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --host HOST           HTTP host and optional port pointing to the Cadasta
+                        server to be tested (default: "http://localhost:8000")
+  -w {Chrome,Firefox,BrowserStack-Chrome}, --webdriver {Chrome,Firefox,BrowserStack-Chrome}
+                        Selenium WebDriver to use (default: Chrome)
+```
+
+For the `pyargs` arguments mentioned in the usage notes, in order to avoid triggering errors due to Python's parsing of command-line arguments, Pytest arguments that start with a hyphen (`-`) should instead be changed to start with a plus sign (`+`). For example, to enable Pytest's verbose mode, you can invoke the script as follows:
+```
+$ ./runtests.py +v
+```
+or:
+```
+$ ./runtests.py +-verbose
+```
+
+To run all functional tests in the `account_tests` directory:
+```
+$ ./runtests.py account_tests/
+```
+
+To run all login functional tests:
+```
+$ ./runtests.py account_tests/test_login.py
+```
+
+To run just a single specific login test:
+```
+$ ./runtests.py account_tests/test_login.py::TestLogin::test_user_can_login_by_username
+```
