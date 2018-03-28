@@ -7,6 +7,12 @@ Individual tests are implemented as individual methods of the test class and nam
 
 For tests that implement more than one test case, use a test name that makes sense for those test cases. For example, the test that implements the Records #LC1 (“User can create location”) and #LD1 (“User can delete location”) test cases is named `test_user_can_create_delete_location`.
 
+For all tests, they should have a docstring indicating which test cases they are targeting for traceability with the Functional Test Cases spreadsheet. For example, the `test_user_can_create_delete_location` test has the following docstring:
+```
+"""Verifies Records test case #LC1, #LD1."""
+```
+
+
 ## Test fixtures
 
 ## Tips
